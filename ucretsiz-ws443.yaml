@@ -1,42 +1,23 @@
-# updated: 2026-12-24 17:00 UTC
+# updated: 2026-12-24 18:22 UTC
 proxies:
-- name: XH-01-vless-562ms-94.241.172.107
+- name: WS-01-vless-342ms-cu.877774.xyz
   type: vless
-  server: 94.241.172.107
+  server: cu.877774.xyz
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-  network: xhttp
+  network: ws
   client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /assets/nl02/
-    host: 94.241.172.107
-    mode: packet-up
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  servername: 94.241.172.107
-- name: XH-02-vless-608ms-185.138.90.169
-  type: vless
-  server: 185.138.90.169
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /api/v2/upload/498aee2dc35eba90cf437ae8
-    host: pl1.efv.me
-    mode: stream-one
-  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
-  servername: pl1.efv.me
-- name: XH-03-vless-777ms-es1.efv.me
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+- name: XH-02-vless-557ms-es1.efv.me
   type: vless
   server: es1.efv.me
   port: 443
@@ -54,9 +35,9 @@ proxies:
     mode: stream-one
   uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
   servername: es1.efv.me
-- name: XH-04-vless-857ms-201.34.142.108
+- name: XH-03-vless-594ms-pl1.efv.me
   type: vless
-  server: 201.34.142.108
+  server: pl1.efv.me
   port: 443
   tls: true
   skip-cert-verify: true
@@ -67,12 +48,29 @@ proxies:
   - h2
   - http/1.1
   xhttp-opts:
-    path: /assets/nlrelay01/
-    host: 201.34.142.108
-    mode: auto
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  servername: 201.34.142.108
-- name: WS-05-vmess-1066ms-chuncheon01.zg
+    path: /api/v2/upload/498aee2dc35eba90cf437ae8
+    host: pl1.efv.me
+    mode: stream-one
+  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
+  servername: pl1.efv.me
+- name: WS-04-vless-974ms-cdn.playremote
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.playremote.stream
+- name: WS-05-vmess-1120ms-chuncheon01.zg
   type: vmess
   server: chuncheon01.zgjok.com
   port: 443
@@ -91,20 +89,21 @@ proxies:
   alterId: 0
   cipher: auto
   servername: chuncheon01.zgjok.com
-- name: WS-06-vless-1093ms-cdn.playremote
+- name: XH-06-vless-1157ms-201.34.142.108
   type: vless
-  server: cdn.playremote.stream
+  server: 201.34.142.108
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-  network: ws
+  network: xhttp
   client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: cdn.playremote.stream
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    host: 201.34.142.108
+    mode: auto
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  servername: 201.34.142.108
