@@ -26,6 +26,11 @@ URI_FEEDS = [
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/trojan.txt",
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt",
     "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt",
+    "https://raw.githubusercontent.com/mheidari98/.proxy/main/all",
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/vmess.txt",
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/trojan.txt",
+    "https://raw.githubusercontent.com/NiREvil/vless/main/sub/SSTime",
+    "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt",
 ]
 
 BAD_HOST_RE = re.compile(
@@ -315,7 +320,15 @@ def main():
             print(f"Warn parse {url}: {e}")
 
     for url in URI_FEEDS:
-        for line in fetched.get(url, "").splitlines():
+        raw = fetched.get(url, "").strip()
+        if not raw:
+            continue
+        if "://" not in raw[:500]:
+            try:
+                raw = base64.b64decode(raw + "=" * (-len(raw) % 4)).decode("utf-8", "ignore")
+            except Exception:
+                pass
+        for line in raw.splitlines():
             add(parse_uri(line))
 
     ws_cands = [n for n in candidates if n["network"] == "ws"]
