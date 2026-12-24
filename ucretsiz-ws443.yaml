@@ -1,259 +1,515 @@
 proxies:
-  - name: "WS-01-vless-599ms-63.181.66.196"
-    type: vless
-    server: "63.181.66.196"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "3a645300-8cde-48dc-88a5-87a88d71c840"
-    servername: "aws73-3bc3.ir-learn.com"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=whdwcbc1jnubuu0g5daw747yfgd997mecjyp0m6zlj2c7534r7j9ix84wnb9c48u"
-      headers:
-        Host: "aws73-3bc3.ir-learn.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-02-vless-698ms-56.228.123.231"
-    type: vless
-    server: "56.228.123.231"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "ad3db5b6-8a0d-40f1-a5de-ccabc4673fec"
-    servername: "aws56-010d.ir-learn.com"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=kfakbac0oj2hswg6rnqde5rddvgkfpi2oc0nl8jln1lmb1g5yff3za28v0y1ht0c"
-      headers:
-        Host: "aws56-010d.ir-learn.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-03-vless-883ms-162.159.249.21"
-    type: vless
-    server: "162.159.249.219"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "b538377e-c372-414d-bd02-becfed21852f"
-    servername: "shazam.wbciran.com"
-    ws-opts:
-      path: "/trn7TJz"
-      headers:
-        Host: "shazam.wbciran.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-04-vless-935ms-98.89.14.169"
-    type: vless
-    server: "98.89.14.169"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "684b4a1c-8c5d-4ef1-9f26-6a0e590de6f6"
-    servername: "aws62-3802.ir-learn.com"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=rm5y0m8pcllujh5rhtyr17anvv0lny9cqadgy4chzjlqyqdp58c7u9k92yrdz1db"
-      headers:
-        Host: "aws62-3802.ir-learn.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-05-vless-952ms-15.156.106.238"
-    type: vless
-    server: "15.156.106.238"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "ae83a528-5150-4079-9b9e-18535d734563"
-    servername: "aws84-ebde.ir-learn.com"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=46laxft0q05f4jinicodi4dyu2fozjjxs3wict4rlbrw8e7z0nhihz9r9vi6a75s"
-      headers:
-        Host: "aws84-ebde.ir-learn.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-06-vless-1014ms-18.118.70.147"
-    type: vless
-    server: "18.118.70.147"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "00d1384c-5532-49a5-b993-a5602c788317"
-    servername: "aws70-1c23.ir-learn.com"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=sgn2pxtfey3iyaytezmttrd81wrakrs5bjgvad1qw9bapq5927cxlybcxzi37lmu"
-      headers:
-        Host: "aws70-1c23.ir-learn.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-07-vless-1675ms-172.67.156.147"
-    type: vless
-    server: "172.67.156.147"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    servername: "jp3.yohototo.top"
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-08-vless-1986ms-aws21-d83b.ir-"
-    type: vless
-    server: "aws21-d83b.ir-learn.com"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "f08dd7d5-13d4-4bfa-9796-248feb4d1796"
-    servername: "aws21-d83b.ir-learn.com"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2"
-      headers:
-        Host: "aws21-d83b.ir-learn.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-09-vless-2219ms-aws18-b40e.ir-"
-    type: vless
-    server: "aws18-b40e.ir-learn.com"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "1966b41c-2b1d-4377-96b4-be1fcf9d7adf"
-    servername: "aws18-b40e.ir-learn.com"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=0i1g2k5967pft1o6e2822fmv7edbdlr5y41ikxu3f0abqebej5xweuvlntkf1g22"
-      headers:
-        Host: "aws18-b40e.ir-learn.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-10-vless-2959ms-104.21.84.217"
-    type: vless
-    server: "104.21.84.217"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "14288ba3-e8e7-4287-bd29-992eb1c40958"
-    servername: "ws.holograms.media"
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "ws.holograms.media"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-11-vless-3838ms-dh4vwwgmsx80v."
-    type: vless
-    server: "dh4vwwgmsx80v.cloudfront.net"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "cf140a83-9a10-4ab8-bfd4-9742b9a449e4"
-    servername: "dh4vwwgmsx80v.cloudfront.net"
-    ws-opts:
-      path: "/Cpanel/logs/api/key65456454564"
-      headers:
-        Host: "dh4vwwgmsx80v.cloudfront.net"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-12-vless-3875ms-voucherportal."
-    type: vless
-    server: "voucherportal.cleanfoodshop.org"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "adbd32cd-5086-413b-bb93-66b01ac33f7c"
-    servername: "voucherportal.cleanfoodshop.org"
-    ws-opts:
-      path: "/media/ws/"
-      headers:
-        Host: "voucherportal.cleanfoodshop.org"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-13-vless-3963ms-aws20-a6b4.ir-"
-    type: vless
-    server: "aws20-a6b4.ir-learn.com"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "39934ef3-de9f-479f-870e-17a5bb1d6080"
-    servername: "aws20-a6b4.ir-learn.com"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf"
-      headers:
-        Host: "aws20-a6b4.ir-learn.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-14-vmess-4308ms-172.67.190.164"
-    type: vmess
-    server: "172.67.190.164"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
-    alterId: 0
-    cipher: "auto"
-    servername: "guanwang.awsno.com"
-    ws-opts:
-      path: "/hls/cctv5phd.m3u8"
-      headers:
-        Host: "guanwang.awsno.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-15-vless-4313ms-aws52-f20e.ir-"
-    type: vless
-    server: "aws52-f20e.ir-learn.com"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "2818bf9f-edde-4fe2-aeb0-dd76ab33abb5"
-    servername: "aws52-f20e.ir-learn.com"
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=ia27a37ly3zhw4mimwjrbihd380fq704xnto3kdu6g4xk1d4gm5fe8e82k41me1q"
-      headers:
-        Host: "aws52-f20e.ir-learn.com"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-  - name: "WS-16-vless-4363ms-cdn.dobrotoget"
-    type: vless
-    server: "cdn.dobrotogether.fun"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    client-fingerprint: chrome
-    uuid: "00000000-0000-0001-0000-000000000000"
-    servername: "cdn.dobrotogether.fun"
-    ws-opts:
-      path: "/session-ws"
-      headers:
-        Host: "cdn.dobrotogether.fun"
-        User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+- name: WS-01-vless-152ms-188.114.97.6
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /id-amz
+    headers:
+      Host: dfsuporte.garena.com.ex33r.eu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 1043634e-8d9d-4736-83fa-f14ddc9d464c
+  servername: dfsuporte.garena.com.ex33r.eu.cc
+- name: WS-02-vless-157ms-172.64.147.2
+  type: vless
+  server: 172.64.147.2
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /id-pusat
+    headers:
+      Host: vltj.qzz.io
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
+  servername: vltj.qzz.io
+- name: WS-03-vless-158ms-104.18.32.47
+  type: vless
+  server: 104.18.32.47
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  servername: nuclear.us.kg
+- name: WS-04-vless-158ms-16.58.235.2
+  type: vless
+  server: 16.58.235.2
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=3dslc9p9bra34xpqphjztvq53y7esauoshovnm9dh0asjt15b9in9tfgegmewn12
+    headers:
+      Host: aws61-4b71.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: a6445bc7-0c89-48fb-8e54-800b8b8cd726
+  servername: aws61-4b71.ir-learn.com
+- name: WS-05-vless-176ms-18.118.70.147
+  type: vless
+  server: 18.118.70.147
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sgn2pxtfey3iyaytezmttrd81wrakrs5bjgvad1qw9bapq5927cxlybcxzi37lmu
+    headers:
+      Host: aws70-1c23.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 00d1384c-5532-49a5-b993-a5602c788317
+  servername: aws70-1c23.ir-learn.com
+- name: WS-06-vless-182ms-15.175.80.35
+  type: vless
+  server: 15.175.80.35
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
+    headers:
+      Host: aws75-bc96.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
+  servername: aws75-bc96.ir-learn.com
+- name: WS-07-vless-183ms-aws21-d83b.ir-
+  type: vless
+  server: aws21-d83b.ir-learn.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+    headers:
+      Host: aws21-d83b.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+  servername: aws21-d83b.ir-learn.com
+- name: WS-08-vless-184ms-188.114.97.6
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /id-pusat
+    headers:
+      Host: quiz.int.vidio.com.ex33r.eu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
+  servername: quiz.int.vidio.com.ex33r.eu.cc
+- name: WS-09-vless-198ms-15.156.106.238
+  type: vless
+  server: 15.156.106.238
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=46laxft0q05f4jinicodi4dyu2fozjjxs3wict4rlbrw8e7z0nhihz9r9vi6a75s
+    headers:
+      Host: aws84-ebde.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: ae83a528-5150-4079-9b9e-18535d734563
+  servername: aws84-ebde.ir-learn.com
+- name: WS-10-vless-211ms-aws52-f20e.ir-
+  type: vless
+  server: aws52-f20e.ir-learn.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=ia27a37ly3zhw4mimwjrbihd380fq704xnto3kdu6g4xk1d4gm5fe8e82k41me1q
+    headers:
+      Host: aws52-f20e.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
+  servername: aws52-f20e.ir-learn.com
+- name: WS-11-vless-224ms-98.89.14.169
+  type: vless
+  server: 98.89.14.169
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=rm5y0m8pcllujh5rhtyr17anvv0lny9cqadgy4chzjlqyqdp58c7u9k92yrdz1db
+    headers:
+      Host: aws62-3802.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 684b4a1c-8c5d-4ef1-9f26-6a0e590de6f6
+  servername: aws62-3802.ir-learn.com
+- name: WS-12-vless-226ms-www.getlucky.c
+  type: vless
+  server: www.getlucky.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Telegram🇨🇳+
+    headers:
+      Host: vp60.cc.cd
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  servername: vp60.cc.cd
+- name: WS-13-trojan-234ms-104.18.43.174
+  type: trojan
+  server: 104.18.43.174
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: tro.baiyi.cloudns.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  password: xhl549341
+  sni: tro.baiyi.cloudns.org
+- name: WS-14-vless-238ms-aws48-a255.ir-
+  type: vless
+  server: aws48-a255.ir-learn.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
+    headers:
+      Host: aws48-a255.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
+  servername: aws48-a255.ir-learn.com
+- name: WS-15-vless-303ms-aws36-dec3.ir-
+  type: vless
+  server: aws36-dec3.ir-learn.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=ai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud
+    headers:
+      Host: aws36-dec3.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 9015c509-fcfe-46b9-b417-cebac4a0273b
+  servername: aws36-dec3.ir-learn.com
+- name: WS-16-vless-309ms-aws18-b40e.ir-
+  type: vless
+  server: aws18-b40e.ir-learn.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=0i1g2k5967pft1o6e2822fmv7edbdlr5y41ikxu3f0abqebej5xweuvlntkf1g22
+    headers:
+      Host: aws18-b40e.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 1966b41c-2b1d-4377-96b4-be1fcf9d7adf
+  servername: aws18-b40e.ir-learn.com
+- name: WS-17-vmess-387ms-score-jpeg-tah
+  type: vmess
+  server: score-jpeg-tahoe-viewers.trycloudflare.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+    headers:
+      Host: score-jpeg-tahoe-viewers.trycloudflare.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  alterId: 0
+  cipher: auto
+  servername: score-jpeg-tahoe-viewers.trycloudflare.com
+- name: WS-18-vless-503ms-99.80.253.204
+  type: vless
+  server: 99.80.253.204
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
+    headers:
+      Host: aws59-8a46.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
+  servername: aws59-8a46.ir-learn.com
+- name: WS-19-vless-513ms-aws13-e282.ir-
+  type: vless
+  server: aws13-e282.ir-learn.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+    headers:
+      Host: aws13-e282.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  servername: aws13-e282.ir-learn.com
+- name: WS-20-vless-572ms-dh4vwwgmsx80v.
+  type: vless
+  server: dh4vwwgmsx80v.cloudfront.net
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/logs/api/key65456454564
+    headers:
+      Host: dh4vwwgmsx80v.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  servername: dh4vwwgmsx80v.cloudfront.net
+- name: WS-21-vless-600ms-s4.ir-learn.co
+  type: vless
+  server: s4.ir-learn.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef
+    headers:
+      Host: s4.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: d5c55b67-3495-40f2-986e-7cf756e6addf
+  servername: s4.ir-learn.com
+- name: WS-22-vless-611ms-63.181.66.196
+  type: vless
+  server: 63.181.66.196
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=whdwcbc1jnubuu0g5daw747yfgd997mecjyp0m6zlj2c7534r7j9ix84wnb9c48u
+    headers:
+      Host: aws73-3bc3.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 3a645300-8cde-48dc-88a5-87a88d71c840
+  servername: aws73-3bc3.ir-learn.com
+- name: WS-23-vless-633ms-aws28-0cb6.ir-
+  type: vless
+  server: aws28-0cb6.ir-learn.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
+    headers:
+      Host: aws28-0cb6.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
+  servername: aws28-0cb6.ir-learn.com
+- name: WS-24-vless-637ms-voucherportal.
+  type: vless
+  server: voucherportal.cleanfoodshop.org
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: voucherportal.cleanfoodshop.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  servername: voucherportal.cleanfoodshop.org
+- name: WS-25-vless-653ms-56.228.123.231
+  type: vless
+  server: 56.228.123.231
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=kfakbac0oj2hswg6rnqde5rddvgkfpi2oc0nl8jln1lmb1g5yff3za28v0y1ht0c
+    headers:
+      Host: aws56-010d.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: ad3db5b6-8a0d-40f1-a5de-ccabc4673fec
+  servername: aws56-010d.ir-learn.com
+- name: WS-26-vless-701ms-aws20-a6b4.ir-
+  type: vless
+  server: aws20-a6b4.ir-learn.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+    headers:
+      Host: aws20-a6b4.ir-learn.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  servername: aws20-a6b4.ir-learn.com
+- name: WS-27-vless-759ms-77.239.104.82
+  type: vless
+  server: 77.239.104.82
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /telegram🇨🇳+
+    headers:
+      Host: vp58.cc.cd
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  servername: vp58.cc.cd
+- name: WS-28-vless-1013ms-cdn.dobrotoget
+  type: vless
+  server: cdn.dobrotogether.fun
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.dobrotogether.fun
+- name: WS-29-vmess-1033ms-openai.com
+  type: vmess
+  server: openai.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    headers:
+      Host: raising-brunette-pointing-orbit.trycloudflare.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  alterId: 0
+  cipher: aes-128-gcm
+  servername: raising-brunette-pointing-orbit.trycloudflare.com
+- name: WS-30-vless-1042ms-162.159.249.21
+  type: vless
+  server: 162.159.249.219
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /trn7TJz
+    headers:
+      Host: shazam.wbciran.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  servername: shazam.wbciran.com
