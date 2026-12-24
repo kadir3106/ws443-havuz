@@ -1,4 +1,4 @@
-# updated: 2026-12-24 16:18 UTC
+# updated: 2026-12-24 16:51 UTC
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -36,143 +36,7 @@ dns:
   - 8.8.8.8
   - system
 proxies:
-- name: WS-01-vless-147ms-aws52-f20e.ir-
-  type: vless
-  server: aws52-f20e.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=ia27a37ly3zhw4mimwjrbihd380fq704xnto3kdu6g4xk1d4gm5fe8e82k41me1q
-    headers:
-      Host: aws52-f20e.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
-  servername: aws52-f20e.ir-learn.com
-- name: XH-02-vless-442ms-94.241.172.107
-  type: vless
-  server: 94.241.172.107
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  xhttp-opts:
-    path: /assets/nl02/
-    host: 94.241.172.107
-    mode: packet-up
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  servername: 94.241.172.107
-- name: WS-03-vless-478ms-s4.ir-learn.co
-  type: vless
-  server: s4.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef
-    headers:
-      Host: s4.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: d5c55b67-3495-40f2-986e-7cf756e6addf
-  servername: s4.ir-learn.com
-- name: XH-04-vless-521ms-es1.efv.me
-  type: vless
-  server: es1.efv.me
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  xhttp-opts:
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-    host: es1.efv.me
-    mode: stream-one
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  servername: es1.efv.me
-- name: XH-05-vless-710ms-201.34.142.108
-  type: vless
-  server: 201.34.142.108
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  xhttp-opts:
-    path: /assets/nlrelay01/
-    host: 201.34.142.108
-    mode: auto
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  servername: 201.34.142.108
-- name: WS-06-vless-840ms-voucherportal.
-  type: vless
-  server: voucherportal.cleanfoodshop.org
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: voucherportal.cleanfoodshop.org
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  servername: voucherportal.cleanfoodshop.org
-- name: WS-07-vless-953ms-cdn.dobrotoget
-  type: vless
-  server: cdn.dobrotogether.fun
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: cdn.dobrotogether.fun
-- name: WS-08-vless-1030ms-162.159.249.21
-  type: vless
-  server: 162.159.249.219
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /usJ7vui
-    headers:
-      Host: shazam.wbciran.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  servername: shazam.wbciran.com
-- name: XH-09-vless-1038ms-pl1.efv.me
+- name: XH-01-vless-818ms-pl1.efv.me
   type: vless
   server: pl1.efv.me
   port: 443
@@ -183,15 +47,52 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+  - http/1.1
   xhttp-opts:
     path: /api/v2/upload/498aee2dc35eba90cf437ae8
     host: pl1.efv.me
     mode: stream-one
   uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
   servername: pl1.efv.me
-- name: WS-10-vmess-1216ms-89.44.193.52
-  type: vmess
-  server: 89.44.193.52
+- name: XH-02-vless-830ms-es1.efv.me
+  type: vless
+  server: es1.efv.me
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+    host: es1.efv.me
+    mode: stream-one
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  servername: es1.efv.me
+- name: XH-03-vless-937ms-94.241.172.107
+  type: vless
+  server: 94.241.172.107
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /assets/nl02/
+    host: 94.241.172.107
+    mode: packet-up
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  servername: 94.241.172.107
+- name: WS-04-vless-2855ms-104.21.84.217
+  type: vless
+  server: 104.21.84.217
   port: 443
   tls: true
   skip-cert-verify: true
@@ -199,15 +100,13 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /7788/secret
+    path: /ws
     headers:
-      Host: zhongya.glnyhlgc.com
+      Host: ws.holograms.media
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  servername: zhongya.glnyhlgc.com
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  servername: ws.holograms.media
 proxy-groups:
 - name: PROXY
   type: select
@@ -215,30 +114,18 @@ proxy-groups:
   - Otomatik-En-Hizli
   - Otomatik-Yedek
   - DIRECT
-  - WS-01-vless-147ms-aws52-f20e.ir-
-  - XH-02-vless-442ms-94.241.172.107
-  - WS-03-vless-478ms-s4.ir-learn.co
-  - XH-04-vless-521ms-es1.efv.me
-  - XH-05-vless-710ms-201.34.142.108
-  - WS-06-vless-840ms-voucherportal.
-  - WS-07-vless-953ms-cdn.dobrotoget
-  - WS-08-vless-1030ms-162.159.249.21
-  - XH-09-vless-1038ms-pl1.efv.me
-  - WS-10-vmess-1216ms-89.44.193.52
+  - XH-01-vless-818ms-pl1.efv.me
+  - XH-02-vless-830ms-es1.efv.me
+  - XH-03-vless-937ms-94.241.172.107
+  - WS-04-vless-2855ms-104.21.84.217
 - name: Otomatik-En-Hizli
   type: url-test
   lazy: false
   proxies: &id001
-  - WS-01-vless-147ms-aws52-f20e.ir-
-  - XH-02-vless-442ms-94.241.172.107
-  - WS-03-vless-478ms-s4.ir-learn.co
-  - XH-04-vless-521ms-es1.efv.me
-  - XH-05-vless-710ms-201.34.142.108
-  - WS-06-vless-840ms-voucherportal.
-  - WS-07-vless-953ms-cdn.dobrotoget
-  - WS-08-vless-1030ms-162.159.249.21
-  - XH-09-vless-1038ms-pl1.efv.me
-  - WS-10-vmess-1216ms-89.44.193.52
+  - XH-01-vless-818ms-pl1.efv.me
+  - XH-02-vless-830ms-es1.efv.me
+  - XH-03-vless-937ms-94.241.172.107
+  - WS-04-vless-2855ms-104.21.84.217
   url: https://www.gstatic.com/generate_204
   expected-status: 204
   interval: 20
