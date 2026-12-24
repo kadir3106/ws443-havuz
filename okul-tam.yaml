@@ -1,4 +1,4 @@
-# updated: 2026-12-24 09:58 UTC
+# updated: 2026-12-24 16:18 UTC
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -36,58 +36,7 @@ dns:
   - 8.8.8.8
   - system
 proxies:
-- name: WS-01-vless-188ms-15.156.106.238
-  type: vless
-  server: 15.156.106.238
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=46laxft0q05f4jinicodi4dyu2fozjjxs3wict4rlbrw8e7z0nhihz9r9vi6a75s
-    headers:
-      Host: aws84-ebde.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: ae83a528-5150-4079-9b9e-18535d734563
-  servername: aws84-ebde.ir-learn.com
-- name: WS-02-vless-193ms-aws21-d83b.ir-
-  type: vless
-  server: aws21-d83b.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
-    headers:
-      Host: aws21-d83b.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
-  servername: aws21-d83b.ir-learn.com
-- name: WS-03-vless-195ms-15.175.80.35
-  type: vless
-  server: 15.175.80.35
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
-    headers:
-      Host: aws75-bc96.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
-  servername: aws75-bc96.ir-learn.com
-- name: WS-04-vless-244ms-aws52-f20e.ir-
+- name: WS-01-vless-147ms-aws52-f20e.ir-
   type: vless
   server: aws52-f20e.ir-learn.com
   port: 443
@@ -104,92 +53,7 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
   servername: aws52-f20e.ir-learn.com
-- name: WS-05-vless-266ms-aws48-a255.ir-
-  type: vless
-  server: aws48-a255.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
-    headers:
-      Host: aws48-a255.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
-  servername: aws48-a255.ir-learn.com
-- name: WS-06-vless-309ms-aws36-dec3.ir-
-  type: vless
-  server: aws36-dec3.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=ai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud
-    headers:
-      Host: aws36-dec3.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 9015c509-fcfe-46b9-b417-cebac4a0273b
-  servername: aws36-dec3.ir-learn.com
-- name: WS-07-vless-314ms-aws18-b40e.ir-
-  type: vless
-  server: aws18-b40e.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=0i1g2k5967pft1o6e2822fmv7edbdlr5y41ikxu3f0abqebej5xweuvlntkf1g22
-    headers:
-      Host: aws18-b40e.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 1966b41c-2b1d-4377-96b4-be1fcf9d7adf
-  servername: aws18-b40e.ir-learn.com
-- name: WS-08-vless-484ms-dh4vwwgmsx80v.
-  type: vless
-  server: dh4vwwgmsx80v.cloudfront.net
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/logs/api/key65456454564
-    headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
-  servername: dh4vwwgmsx80v.cloudfront.net
-- name: WS-09-vless-507ms-aws14-9484.ir-
-  type: vless
-  server: aws14-9484.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji
-    headers:
-      Host: aws14-9484.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 50a6b5fc-c9f5-47f3-a419-d5f130afc5d9
-  servername: aws14-9484.ir-learn.com
-- name: XH-10-vless-523ms-94.241.172.107
+- name: XH-02-vless-442ms-94.241.172.107
   type: vless
   server: 94.241.172.107
   port: 443
@@ -206,41 +70,7 @@ proxies:
     mode: packet-up
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   servername: 94.241.172.107
-- name: WS-11-vless-557ms-aws13-e282.ir-
-  type: vless
-  server: aws13-e282.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
-    headers:
-      Host: aws13-e282.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
-  servername: aws13-e282.ir-learn.com
-- name: WS-12-vless-594ms-aws28-0cb6.ir-
-  type: vless
-  server: aws28-0cb6.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
-    headers:
-      Host: aws28-0cb6.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
-  servername: aws28-0cb6.ir-learn.com
-- name: WS-13-vless-621ms-s4.ir-learn.co
+- name: WS-03-vless-478ms-s4.ir-learn.co
   type: vless
   server: s4.ir-learn.com
   port: 443
@@ -257,24 +87,7 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: d5c55b67-3495-40f2-986e-7cf756e6addf
   servername: s4.ir-learn.com
-- name: WS-14-vless-649ms-aws20-a6b4.ir-
-  type: vless
-  server: aws20-a6b4.ir-learn.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
-    headers:
-      Host: aws20-a6b4.ir-learn.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
-  servername: aws20-a6b4.ir-learn.com
-- name: XH-15-vless-715ms-es1.efv.me
+- name: XH-04-vless-521ms-es1.efv.me
   type: vless
   server: es1.efv.me
   port: 443
@@ -291,24 +104,7 @@ proxies:
     mode: stream-one
   uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
   servername: es1.efv.me
-- name: WS-16-vless-769ms-voucherportal.
-  type: vless
-  server: voucherportal.cleanfoodshop.org
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: voucherportal.cleanfoodshop.org
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  servername: voucherportal.cleanfoodshop.org
-- name: XH-17-vless-783ms-201.34.142.108
+- name: XH-05-vless-710ms-201.34.142.108
   type: vless
   server: 201.34.142.108
   port: 443
@@ -325,7 +121,24 @@ proxies:
     mode: auto
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   servername: 201.34.142.108
-- name: WS-18-vless-1018ms-cdn.dobrotoget
+- name: WS-06-vless-840ms-voucherportal.
+  type: vless
+  server: voucherportal.cleanfoodshop.org
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: voucherportal.cleanfoodshop.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  servername: voucherportal.cleanfoodshop.org
+- name: WS-07-vless-953ms-cdn.dobrotoget
   type: vless
   server: cdn.dobrotogether.fun
   port: 443
@@ -342,7 +155,7 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 00000000-0000-0001-0000-000000000000
   servername: cdn.dobrotogether.fun
-- name: WS-19-vless-1114ms-162.159.249.21
+- name: WS-08-vless-1030ms-162.159.249.21
   type: vless
   server: 162.159.249.219
   port: 443
@@ -352,35 +165,33 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /trn7TJz
+    path: /usJ7vui
     headers:
       Host: shazam.wbciran.com
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: b538377e-c372-414d-bd02-becfed21852f
   servername: shazam.wbciran.com
-- name: WS-20-vmess-1414ms-openai.com
-  type: vmess
-  server: openai.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
-    headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  alterId: 0
-  cipher: aes-128-gcm
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
-- name: WS-21-vless-1884ms-104.21.84.217
+- name: XH-09-vless-1038ms-pl1.efv.me
   type: vless
-  server: 104.21.84.217
+  server: pl1.efv.me
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  xhttp-opts:
+    path: /api/v2/upload/498aee2dc35eba90cf437ae8
+    host: pl1.efv.me
+    mode: stream-one
+  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
+  servername: pl1.efv.me
+- name: WS-10-vmess-1216ms-89.44.193.52
+  type: vmess
+  server: 89.44.193.52
   port: 443
   tls: true
   skip-cert-verify: true
@@ -388,13 +199,15 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /ws
+    path: /7788/secret
     headers:
-      Host: ws.holograms.media
+      Host: zhongya.glnyhlgc.com
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  servername: ws.holograms.media
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
+  servername: zhongya.glnyhlgc.com
 proxy-groups:
 - name: PROXY
   type: select
@@ -402,54 +215,33 @@ proxy-groups:
   - Otomatik-En-Hizli
   - Otomatik-Yedek
   - DIRECT
-  - WS-01-vless-188ms-15.156.106.238
-  - WS-02-vless-193ms-aws21-d83b.ir-
-  - WS-03-vless-195ms-15.175.80.35
-  - WS-04-vless-244ms-aws52-f20e.ir-
-  - WS-05-vless-266ms-aws48-a255.ir-
-  - WS-06-vless-309ms-aws36-dec3.ir-
-  - WS-07-vless-314ms-aws18-b40e.ir-
-  - WS-08-vless-484ms-dh4vwwgmsx80v.
-  - WS-09-vless-507ms-aws14-9484.ir-
-  - XH-10-vless-523ms-94.241.172.107
-  - WS-11-vless-557ms-aws13-e282.ir-
-  - WS-12-vless-594ms-aws28-0cb6.ir-
-  - WS-13-vless-621ms-s4.ir-learn.co
-  - WS-14-vless-649ms-aws20-a6b4.ir-
-  - XH-15-vless-715ms-es1.efv.me
-  - WS-16-vless-769ms-voucherportal.
-  - XH-17-vless-783ms-201.34.142.108
-  - WS-18-vless-1018ms-cdn.dobrotoget
-  - WS-19-vless-1114ms-162.159.249.21
-  - WS-20-vmess-1414ms-openai.com
-  - WS-21-vless-1884ms-104.21.84.217
+  - WS-01-vless-147ms-aws52-f20e.ir-
+  - XH-02-vless-442ms-94.241.172.107
+  - WS-03-vless-478ms-s4.ir-learn.co
+  - XH-04-vless-521ms-es1.efv.me
+  - XH-05-vless-710ms-201.34.142.108
+  - WS-06-vless-840ms-voucherportal.
+  - WS-07-vless-953ms-cdn.dobrotoget
+  - WS-08-vless-1030ms-162.159.249.21
+  - XH-09-vless-1038ms-pl1.efv.me
+  - WS-10-vmess-1216ms-89.44.193.52
 - name: Otomatik-En-Hizli
   type: url-test
   lazy: false
   proxies: &id001
-  - WS-01-vless-188ms-15.156.106.238
-  - WS-02-vless-193ms-aws21-d83b.ir-
-  - WS-03-vless-195ms-15.175.80.35
-  - WS-04-vless-244ms-aws52-f20e.ir-
-  - WS-05-vless-266ms-aws48-a255.ir-
-  - WS-06-vless-309ms-aws36-dec3.ir-
-  - WS-07-vless-314ms-aws18-b40e.ir-
-  - WS-08-vless-484ms-dh4vwwgmsx80v.
-  - WS-09-vless-507ms-aws14-9484.ir-
-  - XH-10-vless-523ms-94.241.172.107
-  - WS-11-vless-557ms-aws13-e282.ir-
-  - WS-12-vless-594ms-aws28-0cb6.ir-
-  - WS-13-vless-621ms-s4.ir-learn.co
-  - WS-14-vless-649ms-aws20-a6b4.ir-
-  - XH-15-vless-715ms-es1.efv.me
-  - WS-16-vless-769ms-voucherportal.
-  - XH-17-vless-783ms-201.34.142.108
-  - WS-18-vless-1018ms-cdn.dobrotoget
-  - WS-19-vless-1114ms-162.159.249.21
-  - WS-20-vmess-1414ms-openai.com
-  - WS-21-vless-1884ms-104.21.84.217
+  - WS-01-vless-147ms-aws52-f20e.ir-
+  - XH-02-vless-442ms-94.241.172.107
+  - WS-03-vless-478ms-s4.ir-learn.co
+  - XH-04-vless-521ms-es1.efv.me
+  - XH-05-vless-710ms-201.34.142.108
+  - WS-06-vless-840ms-voucherportal.
+  - WS-07-vless-953ms-cdn.dobrotoget
+  - WS-08-vless-1030ms-162.159.249.21
+  - XH-09-vless-1038ms-pl1.efv.me
+  - WS-10-vmess-1216ms-89.44.193.52
   url: https://www.gstatic.com/generate_204
-  interval: 60
+  expected-status: 204
+  interval: 20
   timeout: 5000
   tolerance: 40
   max-failed-times: 1
@@ -458,7 +250,8 @@ proxy-groups:
   lazy: false
   proxies: *id001
   url: https://www.gstatic.com/generate_204
-  interval: 60
+  expected-status: 204
+  interval: 20
   timeout: 5000
   max-failed-times: 1
 rules:
