@@ -317,8 +317,8 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=120) as ex:
         ws_alive = [r for r in ex.map(probe_ws101, ws_cands) if r is not None]
     ws_alive.sort(key=lambda x: x[0])
-    to_verify = ws_alive[:180] + [(0.5, n) for n in xhttp_cands]
-    print(f"[2/2] Verifying {len(ws_alive[:180])} WS + {len(xhttp_cands)} XHTTP nodes end-to-end via mihomo...")
+    to_verify = ws_alive[:220] + [(0.5, n) for n in xhttp_cands]
+    print(f"[2/2] Verifying {len(ws_alive[:220])} WS + {len(xhttp_cands)} XHTTP nodes end-to-end via mihomo...")
 
     verified = verify_with_mihomo(to_verify)
     dedup, used_hosts = [], set()
@@ -327,7 +327,7 @@ def main():
         if hk not in used_hosts:
             used_hosts.add(hk)
             dedup.append((ms, node))
-    dedup = dedup[:30]
+    dedup = dedup[:50]
 
     if not dedup:
         print("WARN: No verified nodes found in this run; preserving existing ucretsiz-ws443.yaml")
@@ -345,7 +345,61 @@ def main():
         f"# updated: {ts}\n" + yaml.safe_dump({"proxies": top}, sort_keys=False, allow_unicode=True),
         encoding="utf-8",
     )
-    print(f"SUCCESS: Saved {len(top)} verified TLS-443 nodes (best: {dedup[0][0]} ms, worst: {dedup[-1][0]} ms)")
+
+    names = [c["name"] for c in top]
+    full_cfg = {
+        "mixed-port": 7890,
+        "allow-lan": False,
+        "mode": "rule",
+        "log-level": "info",
+        "ipv6": False,
+        "tcp-concurrent": True,
+        "keep-alive-idle": 15,
+        "keep-alive-interval": 15,
+        "unified-delay": True,
+        "dns": {
+            "enable": True,
+            "ipv6": False,
+            "enhanced-mode": "fake-ip",
+            "fake-ip-range": "198.18.0.1/16",
+            "fake-ip-filter": ["*.lan", "*.local", "*.arpa", "+.msftconnecttest.com", "+.msftncsi.com", "time.*.com", "ntp.*.com"],
+            "default-nameserver": ["system", "1.1.1.1", "8.8.8.8"],
+            "proxy-server-nameserver": ["system", "1.1.1.1", "8.8.8.8"],
+            "direct-nameserver": ["system"],
+            "nameserver": ["1.1.1.1", "8.8.8.8", "system"],
+        },
+        "proxies": top,
+        "proxy-groups": [
+            {"name": "PROXY", "type": "select", "proxies": ["Otomatik-En-Hizli", "Otomatik-Yedek", "DIRECT"] + names},
+            {"name": "Otomatik-En-Hizli", "type": "url-test", "lazy": False, "proxies": names, "url": "https://www.gstatic.com/generate_204", "interval": 60, "timeout": 5000, "tolerance": 40, "max-failed-times": 1},
+            {"name": "Otomatik-Yedek", "type": "fallback", "lazy": False, "proxies": names, "url": "https://www.gstatic.com/generate_204", "interval": 60, "timeout": 5000, "max-failed-times": 1},
+        ],
+        "rules": [
+            "AND,((NETWORK,UDP),(DST-PORT,443)),REJECT",
+            "DOMAIN-SUFFIX,gov.tr,DIRECT",
+            "DOMAIN-SUFFIX,edu.tr,DIRECT",
+            "DOMAIN-SUFFIX,garantibbva.com.tr,DIRECT",
+            "DOMAIN-SUFFIX,isbank.com.tr,DIRECT",
+            "DOMAIN-SUFFIX,ziraatbank.com.tr,DIRECT",
+            "DOMAIN-SUFFIX,yapikredi.com.tr,DIRECT",
+            "DOMAIN-SUFFIX,akbank.com,DIRECT",
+            "DOMAIN-SUFFIX,vakifbank.com.tr,DIRECT",
+            "DOMAIN-SUFFIX,halkbank.com.tr,DIRECT",
+            "DOMAIN-SUFFIX,qnb.com.tr,DIRECT",
+            "DOMAIN-SUFFIX,enpara.com,DIRECT",
+            "DOMAIN-SUFFIX,papara.com,DIRECT",
+            "IP-CIDR,150.171.0.0/16,DIRECT,no-resolve",
+            "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+            "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
+            "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
+            "MATCH,PROXY",
+        ],
+    }
+    pathlib.Path("okul-tam.yaml").write_text(
+        f"# updated: {ts}\n" + yaml.safe_dump(full_cfg, sort_keys=False, allow_unicode=True),
+        encoding="utf-8",
+    )
+    print(f"SUCCESS: Saved {len(top)} verified TLS-443 nodes + okul-tam.yaml (best: {dedup[0][0]} ms, worst: {dedup[-1][0]} ms)")
 
 
 if __name__ == "__main__":

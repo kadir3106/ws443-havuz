@@ -36,9 +36,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add ucretsiz-ws443.yaml
+          git add ucretsiz-ws443.yaml okul-tam.yaml
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update verified WS-443 nodes"
+            git commit -m "chore: update verified TLS-443 nodes"
             git push
             curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/ucretsiz-ws443.yaml" || true
+            curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/okul-tam.yaml" || true
           fi
