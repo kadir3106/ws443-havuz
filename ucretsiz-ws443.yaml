@@ -1,42 +1,6 @@
-# updated: 2026-12-24 16:51 UTC
+# updated: 2026-12-24 17:00 UTC
 proxies:
-- name: XH-01-vless-818ms-pl1.efv.me
-  type: vless
-  server: pl1.efv.me
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /api/v2/upload/498aee2dc35eba90cf437ae8
-    host: pl1.efv.me
-    mode: stream-one
-  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
-  servername: pl1.efv.me
-- name: XH-02-vless-830ms-es1.efv.me
-  type: vless
-  server: es1.efv.me
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-    host: es1.efv.me
-    mode: stream-one
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  servername: es1.efv.me
-- name: XH-03-vless-937ms-94.241.172.107
+- name: XH-01-vless-562ms-94.241.172.107
   type: vless
   server: 94.241.172.107
   port: 443
@@ -54,9 +18,63 @@ proxies:
     mode: packet-up
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   servername: 94.241.172.107
-- name: WS-04-vless-2855ms-104.21.84.217
+- name: XH-02-vless-608ms-185.138.90.169
   type: vless
-  server: 104.21.84.217
+  server: 185.138.90.169
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /api/v2/upload/498aee2dc35eba90cf437ae8
+    host: pl1.efv.me
+    mode: stream-one
+  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
+  servername: pl1.efv.me
+- name: XH-03-vless-777ms-es1.efv.me
+  type: vless
+  server: es1.efv.me
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+    host: es1.efv.me
+    mode: stream-one
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  servername: es1.efv.me
+- name: XH-04-vless-857ms-201.34.142.108
+  type: vless
+  server: 201.34.142.108
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    host: 201.34.142.108
+    mode: auto
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  servername: 201.34.142.108
+- name: WS-05-vmess-1066ms-chuncheon01.zg
+  type: vmess
+  server: chuncheon01.zgjok.com
   port: 443
   tls: true
   skip-cert-verify: true
@@ -64,10 +82,29 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /ws
+    path: /
     headers:
-      Host: ws.holograms.media
+      Host: chuncheon01.zgjok.com
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  servername: ws.holograms.media
+  uuid: 78bed7e1-a22c-4579-9704-4e2c69ff1f1c
+  alterId: 0
+  cipher: auto
+  servername: chuncheon01.zgjok.com
+- name: WS-06-vless-1093ms-cdn.playremote
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.playremote.stream
