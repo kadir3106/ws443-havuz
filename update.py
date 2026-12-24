@@ -30,6 +30,7 @@ URI_FEEDS = [
 
 BAD_HOST_RE = re.compile(
     r"(vmess|vless|trojan|v2ray|xray|shadowsocks|clash|proxy|vpn|"
+    r"ir-learn\.com|cleanfoodshop\.org|dobrotogether\.fun|wbciran\.com|glnyhlgc\.com|"
     r"\.(dpdns\.org|workers\.dev|pages\.dev|duckdns\.org|ddns\.net|no-ip\.|eu\.org|"
     r"eu\.cc|qzz\.io|us\.kg|cc\.cd|cloudns\.[a-z]+|ggff\.net|de5\.net|"
     r"tk|ml|ga|cf|gq|xyz|top|cfd|sbs|icu|buzz)$)",
@@ -92,7 +93,7 @@ def normalize_node(p):
     if net == "ws":
         node["ws-opts"] = {"path": path, "headers": {"Host": host, "User-Agent": CHROME_UA}}
     else:
-        node["alpn"] = ["h2"]
+        node["alpn"] = ["h2", "http/1.1"]
         node["xhttp-opts"] = {"path": path, "host": host, "mode": str(opts.get("mode") or "auto")}
     if ptype == "vless":
         node["uuid"] = cred
@@ -318,20 +319,20 @@ def main():
             add(parse_uri(line))
 
     ws_cands = [n for n in candidates if n["network"] == "ws"]
-    xhttp_cands = [n for n in candidates if n["network"] == "xhttp"][:60]
+    xhttp_cands = [n for n in candidates if n["network"] == "xhttp"][:120]
     print(f"[1/2] Probing {len(ws_cands)} WS + {len(xhttp_cands)} XHTTP clean TLS-443 candidates...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=120) as ex:
         ws_alive = [r for r in ex.map(probe_ws101, ws_cands) if r is not None]
     ws_alive.sort(key=lambda x: x[0])
-    to_verify = ws_alive[:220] + [(0.5, n) for n in xhttp_cands]
-    print(f"[2/2] Verifying {len(ws_alive[:220])} WS + {len(xhttp_cands)} XHTTP nodes end-to-end via mihomo...")
+    to_verify = ws_alive[:250] + [(0.5, n) for n in xhttp_cands]
+    print(f"[2/2] Verifying {len(ws_alive[:250])} WS + {len(xhttp_cands)} XHTTP nodes end-to-end via mihomo...")
 
     verified = verify_with_mihomo(to_verify)
     dedup, used_hosts, root_used = [], set(), {}
     for ms, node in verified:
         hk = _host_of(node)
         rk = _root_domain(hk)
-        if hk not in used_hosts and root_used.get(rk, 0) < 2:
+        if hk not in used_hosts and root_used.get(rk, 0) < 3:
             used_hosts.add(hk)
             root_used[rk] = root_used.get(rk, 0) + 1
             dedup.append((ms, node))
