@@ -272,17 +272,23 @@ def main():
     def _path_of(node):
         return node["ws-opts"]["path"] if node["network"] == "ws" else node["xhttp-opts"]["path"]
 
+    def _root_domain(host):
+        parts = host.lower().strip(".").split(".")
+        return ".".join(parts[-2:]) if len(parts) >= 2 else host.lower()
+
     def add(node):
         if not node:
             return
         hk = _host_of(node)
-        if host_count.get(hk, 0) >= 3:
+        rk = _root_domain(hk)
+        if host_count.get(hk, 0) >= 2 or host_count.get("root:" + rk, 0) >= 6:
             return
         cred = node.get("uuid") or node.get("password") or ""
         key = (node["type"], node["network"], node["server"], cred, _path_of(node))
         if key not in seen:
             seen.add(key)
             host_count[hk] = host_count.get(hk, 0) + 1
+            host_count["root:" + rk] = host_count.get("root:" + rk, 0) + 1
             candidates.append(node)
 
     def fetch(url):
@@ -321,11 +327,13 @@ def main():
     print(f"[2/2] Verifying {len(ws_alive[:220])} WS + {len(xhttp_cands)} XHTTP nodes end-to-end via mihomo...")
 
     verified = verify_with_mihomo(to_verify)
-    dedup, used_hosts = [], set()
+    dedup, used_hosts, root_used = [], set(), {}
     for ms, node in verified:
         hk = _host_of(node)
-        if hk not in used_hosts:
+        rk = _root_domain(hk)
+        if hk not in used_hosts and root_used.get(rk, 0) < 2:
             used_hosts.add(hk)
+            root_used[rk] = root_used.get(rk, 0) + 1
             dedup.append((ms, node))
     dedup = dedup[:50]
 
