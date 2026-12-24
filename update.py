@@ -371,8 +371,8 @@ def main():
         "proxies": top,
         "proxy-groups": [
             {"name": "PROXY", "type": "select", "proxies": ["Otomatik-En-Hizli", "Otomatik-Yedek", "DIRECT"] + names},
-            {"name": "Otomatik-En-Hizli", "type": "url-test", "lazy": False, "proxies": names, "url": "https://www.gstatic.com/generate_204", "interval": 60, "timeout": 5000, "tolerance": 40, "max-failed-times": 1},
-            {"name": "Otomatik-Yedek", "type": "fallback", "lazy": False, "proxies": names, "url": "https://www.gstatic.com/generate_204", "interval": 60, "timeout": 5000, "max-failed-times": 1},
+            {"name": "Otomatik-En-Hizli", "type": "url-test", "lazy": False, "proxies": names, "url": "https://www.gstatic.com/generate_204", "expected-status": 204, "interval": 20, "timeout": 5000, "tolerance": 40, "max-failed-times": 1},
+            {"name": "Otomatik-Yedek", "type": "fallback", "lazy": False, "proxies": names, "url": "https://www.gstatic.com/generate_204", "expected-status": 204, "interval": 20, "timeout": 5000, "max-failed-times": 1},
         ],
         "rules": [
             "AND,((NETWORK,UDP),(DST-PORT,443)),REJECT",
