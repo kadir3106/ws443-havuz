@@ -1,4 +1,4 @@
-# updated: 2026-12-25 09:57 UTC
+# updated: 2026-12-25 18:24 UTC
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -36,9 +36,9 @@ dns:
   - 8.8.8.8
   - system
 proxies:
-- name: WS-01-vless-87ms-104.16.117.219
+- name: WS-01-vless-193ms-104.18.99.69
   type: vless
-  server: 104.16.117.219
+  server: 104.18.99.69
   port: 443
   tls: true
   skip-cert-verify: true
@@ -53,9 +53,9 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   servername: xx.jimobenpao.com
-- name: WS-02-vless-237ms-us.tofreedom.r
+- name: WS-02-vless-1023ms-104.18.47.151
   type: vless
-  server: us.tofreedom.ru
+  server: 104.18.47.151
   port: 443
   tls: true
   skip-cert-verify: true
@@ -63,16 +63,16 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /lv-ws
+    path: /0e188904-0919-4ce7-b017-a83dfd14f308
     headers:
-      Host: us.tofreedom.ru
+      Host: hk5-cdn.xyn.lgbt
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: ce09950f-f260-552f-bad7-ce447067738a
-  servername: us.tofreedom.ru
-- name: WS-03-vmess-327ms-169.197.141.15
-  type: vmess
-  server: 169.197.141.159
+  uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
+  servername: hk5-cdn.xyn.lgbt
+- name: WS-03-vless-2186ms-104.19.0.1
+  type: vless
+  server: 104.19.0.1
   port: 443
   tls: true
   skip-cert-verify: true
@@ -80,156 +80,13 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /linkvws
+    path: /cdnws
     headers:
-      Host: avgobeat.org
+      Host: orc.a56.me
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  servername: avgobeat.org
-- name: XH-04-vless-568ms-157.228.69.149
-  type: vless
-  server: 157.228.69.149
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-    host: es1.efv.me
-    mode: stream-one
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  servername: es1.efv.me
-- name: XH-05-vless-619ms-94.241.172.107
-  type: vless
-  server: 94.241.172.107
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /assets/nl02/
-    host: 94.241.172.107
-    mode: packet-up
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  servername: 94.241.172.107
-- name: WS-06-vless-727ms-my-app-8mpd.go
-  type: vless
-  server: my-app-8mpd.go.altare.global
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws/2b58d99c-ed1d-1033-7e7f-59f13b8218db
-    headers:
-      Host: my-app-8mpd.go.altare.global
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 2b58d99c-ed1d-1033-7e7f-59f13b8218db
-  servername: my-app-8mpd.go.altare.global
-- name: WS-07-vmess-829ms-chuncheon01.zg
-  type: vmess
-  server: chuncheon01.zgjok.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: chuncheon01.zgjok.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 78bed7e1-a22c-4579-9704-4e2c69ff1f1c
-  alterId: 0
-  cipher: auto
-  servername: chuncheon01.zgjok.com
-- name: XH-08-vless-883ms-201.34.142.108
-  type: vless
-  server: 201.34.142.108
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /assets/nlrelay01/
-    host: 201.34.142.108
-    mode: auto
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  servername: 201.34.142.108
-- name: WS-09-vless-1045ms-ildefrance2.to
-  type: vless
-  server: ildefrance2.tofreedom.ru
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /fr2-ws
-    headers:
-      Host: ildefrance2.tofreedom.ru
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 09525d45-d5e6-5427-acd4-0791462648e2
-  servername: ildefrance2.tofreedom.ru
-- name: WS-10-vless-1140ms-cdn.playremote
-  type: vless
-  server: cdn.playremote.stream
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: cdn.playremote.stream
-- name: WS-11-vless-1512ms-83.141.92.243
-  type: vless
-  server: 83.141.92.243
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /smf-moscow-nl-own-20261211?smf_observe=gN9qRr7CwXqKQWso9m7P2MO48rl-OxbbQYBVfybYCuY
-    headers:
-      Host: 83-141-92-243.sslip.io
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 9667894e-7719-4a15-887a-2f16e257892d
-  servername: 83-141-92-243.sslip.io
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  servername: orc.a56.me
 proxy-groups:
 - name: PROXY
   type: select
@@ -237,32 +94,16 @@ proxy-groups:
   - Otomatik-En-Hizli
   - Otomatik-Yedek
   - DIRECT
-  - WS-01-vless-87ms-104.16.117.219
-  - WS-02-vless-237ms-us.tofreedom.r
-  - WS-03-vmess-327ms-169.197.141.15
-  - XH-04-vless-568ms-157.228.69.149
-  - XH-05-vless-619ms-94.241.172.107
-  - WS-06-vless-727ms-my-app-8mpd.go
-  - WS-07-vmess-829ms-chuncheon01.zg
-  - XH-08-vless-883ms-201.34.142.108
-  - WS-09-vless-1045ms-ildefrance2.to
-  - WS-10-vless-1140ms-cdn.playremote
-  - WS-11-vless-1512ms-83.141.92.243
+  - WS-01-vless-193ms-104.18.99.69
+  - WS-02-vless-1023ms-104.18.47.151
+  - WS-03-vless-2186ms-104.19.0.1
 - name: Otomatik-En-Hizli
   type: url-test
   lazy: false
   proxies: &id001
-  - WS-01-vless-87ms-104.16.117.219
-  - WS-02-vless-237ms-us.tofreedom.r
-  - WS-03-vmess-327ms-169.197.141.15
-  - XH-04-vless-568ms-157.228.69.149
-  - XH-05-vless-619ms-94.241.172.107
-  - WS-06-vless-727ms-my-app-8mpd.go
-  - WS-07-vmess-829ms-chuncheon01.zg
-  - XH-08-vless-883ms-201.34.142.108
-  - WS-09-vless-1045ms-ildefrance2.to
-  - WS-10-vless-1140ms-cdn.playremote
-  - WS-11-vless-1512ms-83.141.92.243
+  - WS-01-vless-193ms-104.18.99.69
+  - WS-02-vless-1023ms-104.18.47.151
+  - WS-03-vless-2186ms-104.19.0.1
   url: https://www.gstatic.com/generate_204
   expected-status: 204
   interval: 20
