@@ -1,8 +1,8 @@
-# updated: 2026-12-25 01:06 UTC
+# updated: 2026-12-25 09:57 UTC
 proxies:
-- name: WS-01-vless-116ms-www.hltv.org
+- name: WS-01-vless-87ms-104.16.117.219
   type: vless
-  server: www.hltv.org
+  server: 104.16.117.219
   port: 443
   tls: true
   skip-cert-verify: true
@@ -17,7 +17,43 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   servername: xx.jimobenpao.com
-- name: XH-02-vless-581ms-157.228.69.149
+- name: WS-02-vless-237ms-us.tofreedom.r
+  type: vless
+  server: us.tofreedom.ru
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /lv-ws
+    headers:
+      Host: us.tofreedom.ru
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: ce09950f-f260-552f-bad7-ce447067738a
+  servername: us.tofreedom.ru
+- name: WS-03-vmess-327ms-169.197.141.15
+  type: vmess
+  server: 169.197.141.159
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  servername: avgobeat.org
+- name: XH-04-vless-568ms-157.228.69.149
   type: vless
   server: 157.228.69.149
   port: 443
@@ -35,9 +71,9 @@ proxies:
     mode: stream-one
   uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
   servername: es1.efv.me
-- name: XH-03-vless-622ms-185.138.90.170
+- name: XH-05-vless-619ms-94.241.172.107
   type: vless
-  server: 185.138.90.170
+  server: 94.241.172.107
   port: 443
   tls: true
   skip-cert-verify: true
@@ -48,8 +84,113 @@ proxies:
   - h2
   - http/1.1
   xhttp-opts:
-    path: /api/v2/upload/498aee2dc35eba90cf437ae8
-    host: pl1.efv.me
-    mode: stream-one
-  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
-  servername: pl1.efv.me
+    path: /assets/nl02/
+    host: 94.241.172.107
+    mode: packet-up
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  servername: 94.241.172.107
+- name: WS-06-vless-727ms-my-app-8mpd.go
+  type: vless
+  server: my-app-8mpd.go.altare.global
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws/2b58d99c-ed1d-1033-7e7f-59f13b8218db
+    headers:
+      Host: my-app-8mpd.go.altare.global
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 2b58d99c-ed1d-1033-7e7f-59f13b8218db
+  servername: my-app-8mpd.go.altare.global
+- name: WS-07-vmess-829ms-chuncheon01.zg
+  type: vmess
+  server: chuncheon01.zgjok.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: chuncheon01.zgjok.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 78bed7e1-a22c-4579-9704-4e2c69ff1f1c
+  alterId: 0
+  cipher: auto
+  servername: chuncheon01.zgjok.com
+- name: XH-08-vless-883ms-201.34.142.108
+  type: vless
+  server: 201.34.142.108
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    host: 201.34.142.108
+    mode: auto
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  servername: 201.34.142.108
+- name: WS-09-vless-1045ms-ildefrance2.to
+  type: vless
+  server: ildefrance2.tofreedom.ru
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /fr2-ws
+    headers:
+      Host: ildefrance2.tofreedom.ru
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 09525d45-d5e6-5427-acd4-0791462648e2
+  servername: ildefrance2.tofreedom.ru
+- name: WS-10-vless-1140ms-cdn.playremote
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.playremote.stream
+- name: WS-11-vless-1512ms-83.141.92.243
+  type: vless
+  server: 83.141.92.243
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /smf-moscow-nl-own-20261211?smf_observe=gN9qRr7CwXqKQWso9m7P2MO48rl-OxbbQYBVfybYCuY
+    headers:
+      Host: 83-141-92-243.sslip.io
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 9667894e-7719-4a15-887a-2f16e257892d
+  servername: 83-141-92-243.sslip.io
