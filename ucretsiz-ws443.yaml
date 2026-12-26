@@ -1,44 +1,8 @@
-# updated: 2026-12-26 00:56 UTC
+# updated: 2026-12-26 09:29 UTC
 proxies:
-- name: WS-01-vless-274ms-dl.code-academ
+- name: WS-01-vless-252ms-162.159.153.20
   type: vless
-  server: dl.code-academy.ir
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: dl.code-academy.ir
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: fe876520-8b52-4e60-b7be-3b41fb2e4c9f
-  servername: dl.code-academy.ir
-- name: WS-02-vmess-525ms-scanned-beside
-  type: vmess
-  server: scanned-besides-minute-automation.trycloudflare.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
-    headers:
-      Host: scanned-besides-minute-automation.trycloudflare.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
-  alterId: 0
-  cipher: auto
-  servername: scanned-besides-minute-automation.trycloudflare.com
-- name: WS-03-vless-581ms-172.64.150.17
-  type: vless
-  server: 172.64.150.17
+  server: 162.159.153.209
   port: 443
   tls: true
   skip-cert-verify: true
@@ -53,7 +17,7 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   servername: xx.jimobenpao.com
-- name: XH-04-vless-639ms-94.241.172.107
+- name: XH-02-vless-633ms-94.241.172.107
   type: vless
   server: 94.241.172.107
   port: 443
@@ -71,27 +35,28 @@ proxies:
     mode: packet-up
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   servername: 94.241.172.107
-- name: XH-05-vless-751ms-193.148.253.22
-  type: vless
-  server: 193.148.253.228
+- name: WS-03-vmess-876ms-chuncheon01.zg
+  type: vmess
+  server: chuncheon01.zgjok.com
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-  network: xhttp
+  network: ws
   client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
+  ws-opts:
     path: /
-    host: mama7a.baklajann.ru
-    mode: auto
-  uuid: bfa64ad8-5318-405f-a715-06d5b3479681
-  servername: mama7a.baklajann.ru
-- name: WS-06-vless-753ms-185.34.52.197
+    headers:
+      Host: chuncheon01.zgjok.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 78bed7e1-a22c-4579-9704-4e2c69ff1f1c
+  alterId: 0
+  cipher: auto
+  servername: chuncheon01.zgjok.com
+- name: WS-04-vless-1027ms-relieved-alexi
   type: vless
-  server: 185.34.52.197
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
   port: 443
   tls: true
   skip-cert-verify: true
@@ -99,31 +64,14 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /info/document/proxyip=proxyip.us.cmliussss.net?ed=2560
+    path: /vless
     headers:
-      Host: iok.yunn.me
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  servername: iok.yunn.me
-- name: WS-07-vless-819ms-31.76.1.205
-  type: vless
-  server: 31.76.1.205
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: maroonrecovery.bezl-self.co.uk
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 47ccea4b-10be-4e76-a900-1af42bb34bca
-  servername: maroonrecovery.bezl-self.co.uk
-- name: XH-08-vless-837ms-45.88.176.223
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+- name: XH-05-vless-1208ms-45.88.176.223
   type: vless
   server: 45.88.176.223
   port: 443
@@ -141,60 +89,7 @@ proxies:
     mode: auto
   uuid: d73e3cdc-a80b-4e73-a11b-cc467d7a84f8
   servername: m.yourvibe.my
-- name: XH-09-vless-911ms-201.34.142.108
-  type: vless
-  server: 201.34.142.108
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /assets/nlrelay01/
-    host: 201.34.142.108
-    mode: auto
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  servername: 201.34.142.108
-- name: WS-10-vless-1015ms-sub.prekey.ru
-  type: vless
-  server: sub.prekey.ru
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /prekey-connect
-    headers:
-      Host: sub.prekey.ru
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 32c77d10-bb4e-4603-a90d-bda9338b7c0e
-  servername: sub.prekey.ru
-- name: XH-11-vless-1040ms-rubrd3.hiddenm
-  type: vless
-  server: rubrd3.hiddenmedia.pw
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /media/connect
-    host: fl.srv.hiddenmedia.pw
-    mode: auto
-  uuid: aacd27cc-26e1-4c80-9d40-040be75031da
-  servername: fl.srv.hiddenmedia.pw
-- name: WS-12-vless-1204ms-cdn.playremote
+- name: WS-06-vless-1247ms-cdn.playremote
   type: vless
   server: cdn.playremote.stream
   port: 443
@@ -211,7 +106,7 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 00000000-0000-0001-0000-000000000000
   servername: cdn.playremote.stream
-- name: WS-13-vless-1282ms-fr-free.fastes
+- name: WS-07-vless-1265ms-fr-free.fastes
   type: vless
   server: fr-free.fastestrelay.com
   port: 443
