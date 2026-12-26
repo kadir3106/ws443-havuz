@@ -1,23 +1,6 @@
-# updated: 2026-12-26 09:29 UTC
+# updated: 2026-12-26 17:24 UTC
 proxies:
-- name: WS-01-vless-252ms-162.159.153.20
-  type: vless
-  server: 162.159.153.209
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  servername: xx.jimobenpao.com
-- name: XH-02-vless-633ms-94.241.172.107
+- name: XH-01-vless-722ms-94.241.172.107
   type: vless
   server: 94.241.172.107
   port: 443
@@ -35,9 +18,9 @@ proxies:
     mode: packet-up
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   servername: 94.241.172.107
-- name: WS-03-vmess-876ms-chuncheon01.zg
-  type: vmess
-  server: chuncheon01.zgjok.com
+- name: WS-02-vless-889ms-104.18.113.47
+  type: vless
+  server: 104.18.113.47
   port: 443
   tls: true
   skip-cert-verify: true
@@ -47,33 +30,14 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: chuncheon01.zgjok.com
+      Host: xx.jimobenpao.com
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 78bed7e1-a22c-4579-9704-4e2c69ff1f1c
-  alterId: 0
-  cipher: auto
-  servername: chuncheon01.zgjok.com
-- name: WS-04-vless-1027ms-relieved-alexi
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  servername: xx.jimobenpao.com
+- name: XH-03-vless-1044ms-es1.efv.me
   type: vless
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /vless
-    headers:
-      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
-- name: XH-05-vless-1208ms-45.88.176.223
-  type: vless
-  server: 45.88.176.223
+  server: es1.efv.me
   port: 443
   tls: true
   skip-cert-verify: true
@@ -84,29 +48,12 @@ proxies:
   - h2
   - http/1.1
   xhttp-opts:
-    path: /media/e1c76c
-    host: m.yourvibe.my
-    mode: auto
-  uuid: d73e3cdc-a80b-4e73-a11b-cc467d7a84f8
-  servername: m.yourvibe.my
-- name: WS-06-vless-1247ms-cdn.playremote
-  type: vless
-  server: cdn.playremote.stream
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: cdn.playremote.stream
-- name: WS-07-vless-1265ms-fr-free.fastes
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+    host: es1.efv.me
+    mode: stream-one
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  servername: es1.efv.me
+- name: WS-04-vless-1049ms-fr-free.fastes
   type: vless
   server: fr-free.fastestrelay.com
   port: 443
@@ -123,3 +70,73 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
   servername: fr-free.fastestrelay.com
+- name: WS-05-vmess-1288ms-172.67.190.164
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  servername: guanwang.awsno.com
+- name: WS-06-vless-2089ms-194.147.173.11
+  type: vless
+  server: 194.147.173.117
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  servername: uk1.connectsuite.org
+- name: WS-07-vless-2390ms-18.160.218.56
+  type: vless
+  server: 18.160.218.56
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /vless
+    headers:
+      Host: d76eob7wpy03j.cloudfront.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 17199980-6251-4e11-9e61-878a238b43d7
+  servername: d76eob7wpy03j.cloudfront.net
+- name: WS-08-vless-2858ms-cdn.playremote
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.playremote.stream
