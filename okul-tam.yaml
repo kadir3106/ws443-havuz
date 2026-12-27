@@ -1,4 +1,4 @@
-# updated: 2026-12-27 04:37 UTC
+# updated: 2026-12-27 12:45 UTC
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -36,9 +36,9 @@ dns:
   - 8.8.8.8
   - system
 proxies:
-- name: WS-01-vless-307ms-193.202.11.141
+- name: WS-01-vless-294ms-dl.code-academ
   type: vless
-  server: 193.202.11.141
+  server: dl.code-academy.ir
   port: 443
   tls: true
   skip-cert-verify: true
@@ -46,65 +46,14 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /ws
+    path: /?ed=2048
     headers:
-      Host: usa68.tcpdoor.net
+      Host: dl.code-academy.ir
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
-  servername: usa68.tcpdoor.net
-- name: WS-02-vless-367ms-barbered-matto
-  type: vless
-  server: barbered-mattocks.video-streams.org
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: barbered-mattocks.video-streams.org
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: barbered-mattocks.video-streams.org
-- name: WS-03-vless-391ms-imaginary-warr
-  type: vless
-  server: imaginary-warren.video-streams.org
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: imaginary-warren.video-streams.org
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: imaginary-warren.video-streams.org
-- name: WS-04-vless-415ms-sparkling-gada
-  type: vless
-  server: sparkling-gadabout.quick-cdn.net
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: sparkling-gadabout.quick-cdn.net
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: sparkling-gadabout.quick-cdn.net
-- name: WS-05-vless-441ms-joyfuller-altr
+  uuid: d8dae5bb-3e09-43d4-a04f-da224cb80486
+  servername: dl.code-academy.ir
+- name: WS-02-vless-333ms-joyfuller-altr
   type: vless
   server: joyfuller-altruists.quick-cdn.net
   port: 443
@@ -121,7 +70,75 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   servername: joyfuller-altruists.quick-cdn.net
-- name: WS-06-vless-498ms-anecdotal-part
+- name: WS-03-vless-344ms-sparkling-gada
+  type: vless
+  server: sparkling-gadabout.quick-cdn.net
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: sparkling-gadabout.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: sparkling-gadabout.quick-cdn.net
+- name: WS-04-vless-362ms-193.202.11.141
+  type: vless
+  server: 193.202.11.141
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: usa68.tcpdoor.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+  servername: usa68.tcpdoor.net
+- name: WS-05-vless-389ms-imaginary-warr
+  type: vless
+  server: imaginary-warren.video-streams.org
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: imaginary-warren.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: imaginary-warren.video-streams.org
+- name: WS-06-vless-389ms-barbered-matto
+  type: vless
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: barbered-mattocks.video-streams.org
+- name: WS-07-vless-460ms-anecdotal-part
   type: vless
   server: anecdotal-part.video-streams.org
   port: 443
@@ -138,7 +155,7 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   servername: anecdotal-part.video-streams.org
-- name: XH-07-vless-579ms-196.240.5.35
+- name: XH-08-vless-581ms-196.240.5.35
   type: vless
   server: 196.240.5.35
   port: 443
@@ -156,7 +173,25 @@ proxies:
     mode: stream-one
   uuid: 297df900-66da-4427-8261-3f6cdb524015
   servername: 297df900.ferrin.uk
-- name: XH-08-vless-639ms-94.241.172.107
+- name: XH-09-vless-673ms-api.ferrin.uk
+  type: vless
+  server: api.ferrin.uk
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /
+    host: bc28780a.ferrin.uk
+    mode: auto
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  servername: bc28780a.ferrin.uk
+- name: XH-10-vless-722ms-94.241.172.107
   type: vless
   server: 94.241.172.107
   port: 443
@@ -174,24 +209,7 @@ proxies:
     mode: packet-up
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   servername: 94.241.172.107
-- name: WS-09-vless-724ms-51.24.252.205
-  type: vless
-  server: 51.24.252.205
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-    headers:
-      Host: 51.24.252.205
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
-  servername: 51.24.252.205
-- name: WS-10-vmess-807ms-172.67.190.164
+- name: WS-11-vmess-814ms-172.67.190.164
   type: vmess
   server: 172.67.190.164
   port: 443
@@ -210,7 +228,7 @@ proxies:
   alterId: 0
   cipher: auto
   servername: guanwang.awsno.com
-- name: WS-11-vmess-818ms-chuncheon01.zg
+- name: WS-12-vmess-842ms-chuncheon01.zg
   type: vmess
   server: chuncheon01.zgjok.com
   port: 443
@@ -229,9 +247,9 @@ proxies:
   alterId: 0
   cipher: auto
   servername: chuncheon01.zgjok.com
-- name: XH-12-vless-829ms-es1.efv.me
+- name: XH-13-vless-936ms-178.250.187.12
   type: vless
-  server: es1.efv.me
+  server: 178.250.187.122
   port: 443
   tls: true
   skip-cert-verify: true
@@ -242,14 +260,14 @@ proxies:
   - h2
   - http/1.1
   xhttp-opts:
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-    host: es1.efv.me
+    path: /DE-frank
+    host: velaroorts.ir
     mode: stream-one
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  servername: es1.efv.me
-- name: WS-13-vless-1019ms-104.18.47.151
+  uuid: 9d8bab78-bd7d-44e9-a5c4-75a71a6d5826
+  servername: velaroorts.ir
+- name: WS-14-vless-989ms-51.24.252.205
   type: vless
-  server: 104.18.47.151
+  server: 51.24.252.205
   port: 443
   tls: true
   skip-cert-verify: true
@@ -257,16 +275,16 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /0e188904-0919-4ce7-b017-a83dfd14f308
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
     headers:
-      Host: hk5-cdn.xyn.lgbt
+      Host: 51.24.252.205
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-  servername: hk5-cdn.xyn.lgbt
-- name: WS-14-vmess-1106ms-openai.com
-  type: vmess
-  server: openai.com
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  servername: 51.24.252.205
+- name: WS-15-vless-1235ms-cdn.playremote
+  type: vless
+  server: cdn.playremote.stream
   port: 443
   tls: true
   skip-cert-verify: true
@@ -274,16 +292,14 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    path: /session-ws
     headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
+      Host: cdn.playremote.stream
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  alterId: 0
-  cipher: aes-128-gcm
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
-- name: WS-15-vless-1258ms-fr-free.fastes
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.playremote.stream
+- name: WS-16-vless-1288ms-fr-free.fastes
   type: vless
   server: fr-free.fastestrelay.com
   port: 443
@@ -300,23 +316,24 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
   servername: fr-free.fastestrelay.com
-- name: WS-16-vless-1969ms-104.19.0.1
+- name: XH-17-vless-1409ms-dl.clts.ir
   type: vless
-  server: 104.19.0.1
+  server: dl.clts.ir
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-  network: ws
+  network: xhttp
   client-fingerprint: chrome
-  ws-opts:
-    path: /cdnws
-    headers:
-      Host: orc.a56.me
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
-  servername: orc.a56.me
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /de/api/v5/stream
+    host: dl.clts.ir
+    mode: auto
+  uuid: 2f6e60e1-0350-4983-8e66-1eae2e399f09
+  servername: dl.clts.ir
 proxy-groups:
 - name: PROXY
   type: select
@@ -324,42 +341,44 @@ proxy-groups:
   - Otomatik-En-Hizli
   - Otomatik-Yedek
   - DIRECT
-  - WS-01-vless-307ms-193.202.11.141
-  - WS-02-vless-367ms-barbered-matto
-  - WS-03-vless-391ms-imaginary-warr
-  - WS-04-vless-415ms-sparkling-gada
-  - WS-05-vless-441ms-joyfuller-altr
-  - WS-06-vless-498ms-anecdotal-part
-  - XH-07-vless-579ms-196.240.5.35
-  - XH-08-vless-639ms-94.241.172.107
-  - WS-09-vless-724ms-51.24.252.205
-  - WS-10-vmess-807ms-172.67.190.164
-  - WS-11-vmess-818ms-chuncheon01.zg
-  - XH-12-vless-829ms-es1.efv.me
-  - WS-13-vless-1019ms-104.18.47.151
-  - WS-14-vmess-1106ms-openai.com
-  - WS-15-vless-1258ms-fr-free.fastes
-  - WS-16-vless-1969ms-104.19.0.1
+  - WS-01-vless-294ms-dl.code-academ
+  - WS-02-vless-333ms-joyfuller-altr
+  - WS-03-vless-344ms-sparkling-gada
+  - WS-04-vless-362ms-193.202.11.141
+  - WS-05-vless-389ms-imaginary-warr
+  - WS-06-vless-389ms-barbered-matto
+  - WS-07-vless-460ms-anecdotal-part
+  - XH-08-vless-581ms-196.240.5.35
+  - XH-09-vless-673ms-api.ferrin.uk
+  - XH-10-vless-722ms-94.241.172.107
+  - WS-11-vmess-814ms-172.67.190.164
+  - WS-12-vmess-842ms-chuncheon01.zg
+  - XH-13-vless-936ms-178.250.187.12
+  - WS-14-vless-989ms-51.24.252.205
+  - WS-15-vless-1235ms-cdn.playremote
+  - WS-16-vless-1288ms-fr-free.fastes
+  - XH-17-vless-1409ms-dl.clts.ir
 - name: Otomatik-En-Hizli
   type: url-test
   lazy: false
   proxies: &id001
-  - WS-01-vless-307ms-193.202.11.141
-  - WS-02-vless-367ms-barbered-matto
-  - WS-03-vless-391ms-imaginary-warr
-  - WS-04-vless-415ms-sparkling-gada
-  - WS-05-vless-441ms-joyfuller-altr
-  - WS-06-vless-498ms-anecdotal-part
-  - XH-07-vless-579ms-196.240.5.35
-  - XH-08-vless-639ms-94.241.172.107
-  - WS-09-vless-724ms-51.24.252.205
-  - WS-10-vmess-807ms-172.67.190.164
-  - WS-11-vmess-818ms-chuncheon01.zg
-  - XH-12-vless-829ms-es1.efv.me
-  - WS-13-vless-1019ms-104.18.47.151
-  - WS-14-vmess-1106ms-openai.com
-  - WS-15-vless-1258ms-fr-free.fastes
-  - WS-16-vless-1969ms-104.19.0.1
+  - WS-01-vless-294ms-dl.code-academ
+  - WS-02-vless-333ms-joyfuller-altr
+  - WS-03-vless-344ms-sparkling-gada
+  - WS-04-vless-362ms-193.202.11.141
+  - WS-05-vless-389ms-imaginary-warr
+  - WS-06-vless-389ms-barbered-matto
+  - WS-07-vless-460ms-anecdotal-part
+  - XH-08-vless-581ms-196.240.5.35
+  - XH-09-vless-673ms-api.ferrin.uk
+  - XH-10-vless-722ms-94.241.172.107
+  - WS-11-vmess-814ms-172.67.190.164
+  - WS-12-vmess-842ms-chuncheon01.zg
+  - XH-13-vless-936ms-178.250.187.12
+  - WS-14-vless-989ms-51.24.252.205
+  - WS-15-vless-1235ms-cdn.playremote
+  - WS-16-vless-1288ms-fr-free.fastes
+  - XH-17-vless-1409ms-dl.clts.ir
   url: https://www.gstatic.com/generate_204
   expected-status: 204
   interval: 20
