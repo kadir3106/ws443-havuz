@@ -1,4 +1,4 @@
-# updated: 2026-12-28 22:02 UTC
+# updated: 2026-12-29 06:07 UTC
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -36,43 +36,9 @@ dns:
   - 8.8.8.8
   - system
 proxies:
-- name: WS-01-vless-227ms-146.75.37.242
+- name: WS-01-vless-345ms-151.101.161.24
   type: vless
-  server: 146.75.37.242
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: joyfuller-altruists.quick-cdn.net
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: joyfuller-altruists.quick-cdn.net
-- name: WS-02-vless-251ms-piracy-android
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: piracy-android.video-streams.org
-- name: WS-03-vless-261ms-barbered-matto
-  type: vless
-  server: barbered-mattocks.video-streams.org
+  server: 151.101.161.242
   port: 443
   tls: true
   skip-cert-verify: true
@@ -87,9 +53,9 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   servername: barbered-mattocks.video-streams.org
-- name: WS-04-vless-264ms-guessable-turn
+- name: WS-02-vless-426ms-151.101.129.24
   type: vless
-  server: guessable-turnpikes.cdn-content.com
+  server: 151.101.129.242
   port: 443
   tls: true
   skip-cert-verify: true
@@ -99,29 +65,12 @@ proxies:
   ws-opts:
     path: /ws
     headers:
-      Host: guessable-turnpikes.cdn-content.com
+      Host: joyfuller-altruists.quick-cdn.net
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: guessable-turnpikes.cdn-content.com
-- name: WS-05-vless-266ms-imaginary-warr
-  type: vless
-  server: imaginary-warren.video-streams.org
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: imaginary-warren.video-streams.org
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: imaginary-warren.video-streams.org
-- name: WS-06-vless-279ms-adheres-scrupl
+  servername: joyfuller-altruists.quick-cdn.net
+- name: WS-03-vless-444ms-adheres-scrupl
   type: vless
   server: adheres-scruple.quick-cdn.net
   port: 443
@@ -138,9 +87,9 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   servername: adheres-scruple.quick-cdn.net
-- name: WS-07-vless-379ms-172.66.172.174
+- name: WS-04-vless-446ms-guessable-turn
   type: vless
-  server: 172.66.172.174
+  server: guessable-turnpikes.cdn-content.com
   port: 443
   tls: true
   skip-cert-verify: true
@@ -148,14 +97,31 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /vless
+    path: /ws
     headers:
-      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+      Host: guessable-turnpikes.cdn-content.com
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
-- name: WS-08-vless-391ms-63.33.112.153
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: guessable-turnpikes.cdn-content.com
+- name: WS-05-vless-512ms-146.75.37.242
+  type: vless
+  server: 146.75.37.242
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: anecdotal-part.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: anecdotal-part.video-streams.org
+- name: WS-06-vless-648ms-63.33.112.153
   type: vless
   server: 63.33.112.153
   port: 443
@@ -172,25 +138,24 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
   servername: 63.33.112.153
-- name: XH-09-vless-419ms-196.240.4.36
+- name: WS-07-vless-650ms-piracy-android
   type: vless
-  server: 196.240.4.36
+  server: piracy-android.video-streams.org
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-  network: xhttp
+  network: ws
   client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /
-    host: 267ace9f.ferrin.uk
-    mode: auto
-  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
-  servername: 267ace9f.ferrin.uk
-- name: XH-10-vless-422ms-94.241.172.107
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: piracy-android.video-streams.org
+- name: XH-08-vless-662ms-94.241.172.107
   type: vless
   server: 94.241.172.107
   port: 443
@@ -208,7 +173,42 @@ proxies:
     mode: packet-up
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   servername: 94.241.172.107
-- name: WS-11-vless-433ms-51.24.252.205
+- name: XH-09-vless-663ms-185.138.90.169
+  type: vless
+  server: 185.138.90.169
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /api/v2/upload/498aee2dc35eba90cf437ae8
+    host: pl1.efv.me
+    mode: stream-one
+  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
+  servername: pl1.efv.me
+- name: WS-10-vless-670ms-151.101.1.242
+  type: vless
+  server: 151.101.1.242
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: b4a96c71-10f0-4798-9780-c0564cee0fd6
+  servername: minimize-evenness.cdn-content.com
+- name: WS-11-vless-721ms-51.24.252.205
   type: vless
   server: 51.24.252.205
   port: 443
@@ -225,24 +225,7 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
   servername: 51.24.252.205
-- name: WS-12-vless-466ms-94.103.82.28
-  type: vless
-  server: 94.103.82.28
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /native-pilot/
-    headers:
-      Host: shorts.blog-forme.ru
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 22d17908-8aa4-4d9f-9c06-658cbae52b28
-  servername: shorts.blog-forme.ru
-- name: XH-13-vless-508ms-134.17.14.124
+- name: XH-12-vless-755ms-134.17.14.124
   type: vless
   server: 134.17.14.124
   port: 443
@@ -260,59 +243,7 @@ proxies:
     mode: stream-one
   uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
   servername: byw-2.avito.business
-- name: WS-14-vless-536ms-157.90.163.56
-  type: vless
-  server: 157.90.163.56
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: nam.node-37.ir
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: fc66f21f-419c-41ff-8753-2c4c96a29dfd
-  servername: nam.node-37.ir
-- name: XH-15-vless-567ms-196.240.5.36
-  type: vless
-  server: 196.240.5.36
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /fi
-    host: 3617be38.ferrin.uk
-    mode: stream-one
-  uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653
-  servername: 3617be38.ferrin.uk
-- name: WS-16-vless-574ms-sparkling-gada
-  type: vless
-  server: sparkling-gadabout.quick-cdn.net
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: sparkling-gadabout.quick-cdn.net
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: sparkling-gadabout.quick-cdn.net
-- name: XH-17-vless-619ms-45.88.176.223
+- name: XH-13-vless-794ms-45.88.176.223
   type: vless
   server: 45.88.176.223
   port: 443
@@ -330,9 +261,43 @@ proxies:
     mode: auto
   uuid: d73e3cdc-a80b-4e73-a11b-cc467d7a84f8
   servername: m.yourvibe.my
-- name: XH-18-vless-749ms-pl1.efv.me
+- name: WS-14-vless-827ms-sparkling-gada
   type: vless
-  server: pl1.efv.me
+  server: sparkling-gadabout.quick-cdn.net
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: sparkling-gadabout.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: sparkling-gadabout.quick-cdn.net
+- name: WS-15-vless-831ms-157.90.163.56
+  type: vless
+  server: 157.90.163.56
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: nam.node-37.ir
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: fc66f21f-419c-41ff-8753-2c4c96a29dfd
+  servername: nam.node-37.ir
+- name: XH-16-vless-840ms-196.240.5.36
+  type: vless
+  server: 196.240.5.36
   port: 443
   tls: true
   skip-cert-verify: true
@@ -343,12 +308,46 @@ proxies:
   - h2
   - http/1.1
   xhttp-opts:
-    path: /api/v2/upload/498aee2dc35eba90cf437ae8
-    host: pl1.efv.me
+    path: /fi
+    host: 3617be38.ferrin.uk
     mode: stream-one
-  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
-  servername: pl1.efv.me
-- name: WS-19-vless-935ms-cdn.playremote
+  uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653
+  servername: 3617be38.ferrin.uk
+- name: WS-17-vless-1063ms-162.159.147.77
+  type: vless
+  server: 162.159.147.77
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /asonet
+    headers:
+      Host: ai.filibo.info
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: adfbb4be-575a-4bd9-b245-d5861c722052
+  servername: ai.filibo.info
+- name: WS-18-vless-1166ms-94.103.82.28
+  type: vless
+  server: 94.103.82.28
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /native-pilot/
+    headers:
+      Host: shorts.blog-forme.ru
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 22d17908-8aa4-4d9f-9c06-658cbae52b28
+  servername: shorts.blog-forme.ru
+- name: WS-19-vless-1215ms-cdn.playremote
   type: vless
   server: cdn.playremote.stream
   port: 443
@@ -365,7 +364,7 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 00000000-0000-0001-0000-000000000000
   servername: cdn.playremote.stream
-- name: WS-20-vless-980ms-fr-free.fastes
+- name: WS-20-vless-1252ms-fr-free.fastes
   type: vless
   server: fr-free.fastestrelay.com
   port: 443
@@ -382,6 +381,40 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
   servername: fr-free.fastestrelay.com
+- name: WS-21-vless-1452ms-188.114.97.1
+  type: vless
+  server: 188.114.97.1
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /alf-ws-17b2
+    headers:
+      Host: wallweb-europe1-feri.orkant.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 5a35eab4-740e-49dd-851b-a48c1e7bd6d6
+  servername: wallweb-europe1-feri.orkant.dev
+- name: WS-22-vless-3114ms-154.9.227.100
+  type: vless
+  server: 154.9.227.100
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  servername: uk1.connectsuite.org
 proxy-groups:
 - name: PROXY
   type: select
@@ -389,50 +422,54 @@ proxy-groups:
   - Otomatik-En-Hizli
   - Otomatik-Yedek
   - DIRECT
-  - WS-01-vless-227ms-146.75.37.242
-  - WS-02-vless-251ms-piracy-android
-  - WS-03-vless-261ms-barbered-matto
-  - WS-04-vless-264ms-guessable-turn
-  - WS-05-vless-266ms-imaginary-warr
-  - WS-06-vless-279ms-adheres-scrupl
-  - WS-07-vless-379ms-172.66.172.174
-  - WS-08-vless-391ms-63.33.112.153
-  - XH-09-vless-419ms-196.240.4.36
-  - XH-10-vless-422ms-94.241.172.107
-  - WS-11-vless-433ms-51.24.252.205
-  - WS-12-vless-466ms-94.103.82.28
-  - XH-13-vless-508ms-134.17.14.124
-  - WS-14-vless-536ms-157.90.163.56
-  - XH-15-vless-567ms-196.240.5.36
-  - WS-16-vless-574ms-sparkling-gada
-  - XH-17-vless-619ms-45.88.176.223
-  - XH-18-vless-749ms-pl1.efv.me
-  - WS-19-vless-935ms-cdn.playremote
-  - WS-20-vless-980ms-fr-free.fastes
+  - WS-01-vless-345ms-151.101.161.24
+  - WS-02-vless-426ms-151.101.129.24
+  - WS-03-vless-444ms-adheres-scrupl
+  - WS-04-vless-446ms-guessable-turn
+  - WS-05-vless-512ms-146.75.37.242
+  - WS-06-vless-648ms-63.33.112.153
+  - WS-07-vless-650ms-piracy-android
+  - XH-08-vless-662ms-94.241.172.107
+  - XH-09-vless-663ms-185.138.90.169
+  - WS-10-vless-670ms-151.101.1.242
+  - WS-11-vless-721ms-51.24.252.205
+  - XH-12-vless-755ms-134.17.14.124
+  - XH-13-vless-794ms-45.88.176.223
+  - WS-14-vless-827ms-sparkling-gada
+  - WS-15-vless-831ms-157.90.163.56
+  - XH-16-vless-840ms-196.240.5.36
+  - WS-17-vless-1063ms-162.159.147.77
+  - WS-18-vless-1166ms-94.103.82.28
+  - WS-19-vless-1215ms-cdn.playremote
+  - WS-20-vless-1252ms-fr-free.fastes
+  - WS-21-vless-1452ms-188.114.97.1
+  - WS-22-vless-3114ms-154.9.227.100
 - name: Otomatik-En-Hizli
   type: url-test
   lazy: false
   proxies: &id001
-  - WS-01-vless-227ms-146.75.37.242
-  - WS-02-vless-251ms-piracy-android
-  - WS-03-vless-261ms-barbered-matto
-  - WS-04-vless-264ms-guessable-turn
-  - WS-05-vless-266ms-imaginary-warr
-  - WS-06-vless-279ms-adheres-scrupl
-  - WS-07-vless-379ms-172.66.172.174
-  - WS-08-vless-391ms-63.33.112.153
-  - XH-09-vless-419ms-196.240.4.36
-  - XH-10-vless-422ms-94.241.172.107
-  - WS-11-vless-433ms-51.24.252.205
-  - WS-12-vless-466ms-94.103.82.28
-  - XH-13-vless-508ms-134.17.14.124
-  - WS-14-vless-536ms-157.90.163.56
-  - XH-15-vless-567ms-196.240.5.36
-  - WS-16-vless-574ms-sparkling-gada
-  - XH-17-vless-619ms-45.88.176.223
-  - XH-18-vless-749ms-pl1.efv.me
-  - WS-19-vless-935ms-cdn.playremote
-  - WS-20-vless-980ms-fr-free.fastes
+  - WS-01-vless-345ms-151.101.161.24
+  - WS-02-vless-426ms-151.101.129.24
+  - WS-03-vless-444ms-adheres-scrupl
+  - WS-04-vless-446ms-guessable-turn
+  - WS-05-vless-512ms-146.75.37.242
+  - WS-06-vless-648ms-63.33.112.153
+  - WS-07-vless-650ms-piracy-android
+  - XH-08-vless-662ms-94.241.172.107
+  - XH-09-vless-663ms-185.138.90.169
+  - WS-10-vless-670ms-151.101.1.242
+  - WS-11-vless-721ms-51.24.252.205
+  - XH-12-vless-755ms-134.17.14.124
+  - XH-13-vless-794ms-45.88.176.223
+  - WS-14-vless-827ms-sparkling-gada
+  - WS-15-vless-831ms-157.90.163.56
+  - XH-16-vless-840ms-196.240.5.36
+  - WS-17-vless-1063ms-162.159.147.77
+  - WS-18-vless-1166ms-94.103.82.28
+  - WS-19-vless-1215ms-cdn.playremote
+  - WS-20-vless-1252ms-fr-free.fastes
+  - WS-21-vless-1452ms-188.114.97.1
+  - WS-22-vless-3114ms-154.9.227.100
   url: https://www.gstatic.com/generate_204
   expected-status: 204
   interval: 20
