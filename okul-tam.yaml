@@ -1,4 +1,4 @@
-# updated: 2026-12-30 13:45 UTC
+# updated: 2026-12-30 22:24 UTC
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -36,81 +36,7 @@ dns:
   - 8.8.8.8
   - system
 proxies:
-- name: WS-01-vmess-304ms-ghus21.westmgr
-  type: vmess
-  server: ghus21.westmgreen.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /wes
-    headers:
-      Host: ghus21.westmgreen.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: e46e8f1a-4a09-4610-a4d6-d7c2d90b6d29
-  alterId: 0
-  cipher: auto
-  servername: ghus21.westmgreen.com
-- name: WS-02-vmess-318ms-ghus23.westmgr
-  type: vmess
-  server: ghus23.westmgreen.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /wes
-    headers:
-      Host: ghus23.westmgreen.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: d74230f2-d6d0-40d2-9dbc-347dea437f24
-  alterId: 0
-  cipher: auto
-  servername: ghus23.westmgreen.com
-- name: XH-03-vless-592ms-196.240.4.36
-  type: vless
-  server: 196.240.4.36
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /
-    host: 267ace9f.ferrin.uk
-    mode: auto
-  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
-  servername: 267ace9f.ferrin.uk
-- name: XH-04-vless-725ms-178.250.187.12
-  type: vless
-  server: 178.250.187.122
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /DE-frank
-    host: velaroorts.ir
-    mode: stream-one
-  uuid: 9d8bab78-bd7d-44e9-a5c4-75a71a6d5826
-  servername: velaroorts.ir
-- name: XH-05-vless-840ms-94.241.172.107
+- name: XH-01-vless-531ms-94.241.172.107
   type: vless
   server: 94.241.172.107
   port: 443
@@ -128,28 +54,27 @@ proxies:
     mode: packet-up
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   servername: 94.241.172.107
-- name: WS-06-vmess-1092ms-guanwang.awsno
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  servername: guanwang.awsno.com
-- name: WS-07-vless-1105ms-fr-free.fastes
+- name: XH-02-vless-584ms-196.240.4.36
   type: vless
-  server: fr-free.fastestrelay.com
+  server: 196.240.4.36
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /
+    host: 267ace9f.ferrin.uk
+    mode: auto
+  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
+  servername: 267ace9f.ferrin.uk
+- name: WS-03-vless-603ms-198.35.47.129
+  type: vless
+  server: 198.35.47.129
   port: 443
   tls: true
   skip-cert-verify: true
@@ -157,14 +82,14 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /700gvl-us-free
+    path: /warp
     headers:
-      Host: fr-free.fastestrelay.com
+      Host: us.koude.win
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
-  servername: fr-free.fastestrelay.com
-- name: WS-08-vless-1717ms-51.24.252.205
+  uuid: f65b5a08-089d-4b82-b8c1-bb7e613d13ee
+  servername: us.koude.win
+- name: WS-04-vless-765ms-51.24.252.205
   type: vless
   server: 51.24.252.205
   port: 443
@@ -181,9 +106,9 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
   servername: 51.24.252.205
-- name: WS-09-vless-3039ms-13.33.53.41
+- name: WS-05-vless-955ms-13.33.53.42
   type: vless
-  server: 13.33.53.41
+  server: 13.33.53.42
   port: 443
   tls: true
   skip-cert-verify: true
@@ -198,6 +123,57 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
   servername: wet.edgesim.site
+- name: WS-06-vless-1012ms-cdn.playremote
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.playremote.stream
+- name: WS-07-vless-1063ms-fr-free.fastes
+  type: vless
+  server: fr-free.fastestrelay.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /700gvl-us-free
+    headers:
+      Host: fr-free.fastestrelay.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
+  servername: fr-free.fastestrelay.com
+- name: WS-08-vless-3262ms-188.114.98.0
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  servername: orc.a56.me
 proxy-groups:
 - name: PROXY
   type: select
@@ -205,28 +181,26 @@ proxy-groups:
   - Otomatik-En-Hizli
   - Otomatik-Yedek
   - DIRECT
-  - WS-01-vmess-304ms-ghus21.westmgr
-  - WS-02-vmess-318ms-ghus23.westmgr
-  - XH-03-vless-592ms-196.240.4.36
-  - XH-04-vless-725ms-178.250.187.12
-  - XH-05-vless-840ms-94.241.172.107
-  - WS-06-vmess-1092ms-guanwang.awsno
-  - WS-07-vless-1105ms-fr-free.fastes
-  - WS-08-vless-1717ms-51.24.252.205
-  - WS-09-vless-3039ms-13.33.53.41
+  - XH-01-vless-531ms-94.241.172.107
+  - XH-02-vless-584ms-196.240.4.36
+  - WS-03-vless-603ms-198.35.47.129
+  - WS-04-vless-765ms-51.24.252.205
+  - WS-05-vless-955ms-13.33.53.42
+  - WS-06-vless-1012ms-cdn.playremote
+  - WS-07-vless-1063ms-fr-free.fastes
+  - WS-08-vless-3262ms-188.114.98.0
 - name: Otomatik-En-Hizli
   type: url-test
   lazy: false
   proxies: &id001
-  - WS-01-vmess-304ms-ghus21.westmgr
-  - WS-02-vmess-318ms-ghus23.westmgr
-  - XH-03-vless-592ms-196.240.4.36
-  - XH-04-vless-725ms-178.250.187.12
-  - XH-05-vless-840ms-94.241.172.107
-  - WS-06-vmess-1092ms-guanwang.awsno
-  - WS-07-vless-1105ms-fr-free.fastes
-  - WS-08-vless-1717ms-51.24.252.205
-  - WS-09-vless-3039ms-13.33.53.41
+  - XH-01-vless-531ms-94.241.172.107
+  - XH-02-vless-584ms-196.240.4.36
+  - WS-03-vless-603ms-198.35.47.129
+  - WS-04-vless-765ms-51.24.252.205
+  - WS-05-vless-955ms-13.33.53.42
+  - WS-06-vless-1012ms-cdn.playremote
+  - WS-07-vless-1063ms-fr-free.fastes
+  - WS-08-vless-3262ms-188.114.98.0
   url: https://www.gstatic.com/generate_204
   expected-status: 204
   interval: 20
