@@ -1,6 +1,6 @@
-# updated: 2026-12-29 23:11 UTC
+# updated: 2026-12-30 05:13 UTC
 proxies:
-- name: WS-01-vless-146ms-104.17.74.134
+- name: WS-01-vless-139ms-104.17.74.134
   type: vless
   server: 104.17.74.134
   port: 443
@@ -10,14 +10,14 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /
+    path: /?ed=2048fp=chrome
     headers:
       Host: s2.subs.ccwu.cc
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
   servername: s2.subs.ccwu.cc
-- name: XH-02-vless-545ms-52.84.150.167
+- name: XH-02-vless-432ms-52.84.150.167
   type: vless
   server: 52.84.150.167
   port: 443
@@ -35,26 +35,9 @@ proxies:
     mode: packet-up
   uuid: 65e817bd-d972-489d-865c-1a165dee79df
   servername: sh.zyrpaketsalam.online
-- name: WS-03-vless-572ms-192.178.41.13
+- name: XH-03-vless-635ms-94.241.172.107
   type: vless
-  server: 192.178.41.13
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: tm-google-cloud-304667657444.europe-west3.run.app
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 800a232e-97a0-4025-a3ab-afe7636ccacb
-  servername: play.google.com
-- name: XH-04-vless-661ms-196.240.4.36
-  type: vless
-  server: 196.240.4.36
+  server: 94.241.172.107
   port: 443
   tls: true
   skip-cert-verify: true
@@ -65,12 +48,12 @@ proxies:
   - h2
   - http/1.1
   xhttp-opts:
-    path: /
-    host: 267ace9f.ferrin.uk
-    mode: auto
-  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
-  servername: 267ace9f.ferrin.uk
-- name: WS-05-vless-692ms-51.24.252.205
+    path: /assets/nl02/
+    host: 94.241.172.107
+    mode: packet-up
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  servername: 94.241.172.107
+- name: WS-04-vless-650ms-51.24.252.205
   type: vless
   server: 51.24.252.205
   port: 443
@@ -87,7 +70,59 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
   servername: 51.24.252.205
-- name: WS-06-vmess-816ms-guanwang.awsno
+- name: WS-05-vless-677ms-198.35.47.129
+  type: vless
+  server: 198.35.47.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /warp
+    headers:
+      Host: us.koude.win
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: f65b5a08-089d-4b82-b8c1-bb7e613d13ee
+  servername: us.koude.win
+- name: WS-06-vless-762ms-13.33.53.42
+  type: vless
+  server: 13.33.53.42
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: wet.edgesim.site
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
+  servername: wet.edgesim.site
+- name: XH-07-vless-798ms-193.148.253.22
+  type: vless
+  server: 193.148.253.228
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /
+    host: mama2a.baklajann.ru
+    mode: auto
+  uuid: 276cd6d9-d314-48b4-9834-eefb0b7b585f
+  servername: mama2a.baklajann.ru
+- name: WS-08-vmess-876ms-guanwang.awsno
   type: vmess
   server: guanwang.awsno.com
   port: 443
@@ -106,45 +141,9 @@ proxies:
   alterId: 0
   cipher: auto
   servername: guanwang.awsno.com
-- name: XH-07-vless-834ms-es1.efv.me
+- name: WS-09-vless-881ms-balancer.davai
   type: vless
-  server: es1.efv.me
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-    host: es1.efv.me
-    mode: stream-one
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  servername: es1.efv.me
-- name: XH-08-vless-867ms-94.241.172.107
-  type: vless
-  server: 94.241.172.107
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: xhttp
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /assets/nl02/
-    host: 94.241.172.107
-    mode: packet-up
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  servername: 94.241.172.107
-- name: WS-09-vless-1074ms-198.35.47.129
-  type: vless
-  server: 198.35.47.129
+  server: balancer.davaibezbana.cc
   port: 443
   tls: true
   skip-cert-verify: true
@@ -152,65 +151,14 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /warp
+    path: /upload/session
     headers:
-      Host: us.koude.win
+      Host: balancer.davaibezbana.cc
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: f65b5a08-089d-4b82-b8c1-bb7e613d13ee
-  servername: us.koude.win
-- name: WS-10-vless-1221ms-fr-free.fastes
-  type: vless
-  server: fr-free.fastestrelay.com
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /700gvl-us-free
-    headers:
-      Host: fr-free.fastestrelay.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
-  servername: fr-free.fastestrelay.com
-- name: WS-11-vless-1789ms-95.129.236.176
-  type: vless
-  server: 95.129.236.176
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: cdn.playremote.stream
-- name: WS-12-vless-1794ms-trx.tools
-  type: vless
-  server: trx.tools
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  servername: trx.tools
-- name: WS-13-vless-2351ms-94.103.82.28
+  uuid: d70566fa-e9cc-c350-8344-de15b860d8b3
+  servername: balancer.davaibezbana.cc
+- name: WS-10-vless-1131ms-94.103.82.28
   type: vless
   server: 94.103.82.28
   port: 443
@@ -227,3 +175,122 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 22d17908-8aa4-4d9f-9c06-658cbae52b28
   servername: shorts.blog-forme.ru
+- name: WS-11-vless-1211ms-cdn.werfad.onl
+  type: vless
+  server: cdn.werfad.online
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws/ek7Qp2mZ
+    headers:
+      Host: cdn.werfad.online
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
+  servername: cdn.werfad.online
+- name: WS-12-vless-1249ms-fr-free.fastes
+  type: vless
+  server: fr-free.fastestrelay.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /700gvl-us-free
+    headers:
+      Host: fr-free.fastestrelay.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
+  servername: fr-free.fastestrelay.com
+- name: WS-13-vless-1269ms-84.38.184.32
+  type: vless
+  server: 84.38.184.32
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /stream/video41?smf_observe=m5GmY9XyqNcJARHXRT4koBYiluxXzrWjBpSH6anHHBA
+    headers:
+      Host: 84-38-184-32.sslip.io
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 9791a066-8581-443f-84f5-2b63ba1eb4f8
+  servername: 84-38-184-32.sslip.io
+- name: WS-14-vless-1784ms-185.178.208.16
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /api/v2/partner-ddg/
+    headers:
+      Host: s677777.autokupol.ru
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  servername: trx.tools
+- name: WS-15-vless-1786ms-95.129.236.176
+  type: vless
+  server: 95.129.236.176
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.playremote.stream
+- name: WS-16-vless-1795ms-45.135.235.1
+  type: vless
+  server: 45.135.235.1
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: permskiykray.click
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
+  servername: permskiykray.click
+- name: WS-17-vless-2541ms-154.9.227.100
+  type: vless
+  server: 154.9.227.100
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  servername: uk1.connectsuite.org
