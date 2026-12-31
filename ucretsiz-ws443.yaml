@@ -1,8 +1,8 @@
-# updated: 2026-12-31 05:16 UTC
+# updated: 2026-12-31 13:58 UTC
 proxies:
-- name: WS-01-vless-814ms-192.124.189.90
+- name: WS-01-vless-969ms-82.117.87.103
   type: vless
-  server: 192.124.189.90
+  server: 82.117.87.103
   port: 443
   tls: true
   skip-cert-verify: true
@@ -10,50 +10,16 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /pg/li8571-f86256e9bb5299f2
+    path: /entry/aleque/de9
     headers:
-      Host: 48na9.nsgf.3b8.bc.edui.bbroot.com
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
-  servername: 48na9.nsgf.3b8.bc.edui.bbroot.com
-- name: WS-02-vless-826ms-13.33.53.42
-  type: vless
-  server: 13.33.53.42
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: wet.edgesim.site
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
-  servername: wet.edgesim.site
-- name: WS-03-vless-1155ms-109.107.189.19
-  type: vless
-  server: 109.107.189.199
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /entry/aleque/de8
-    headers:
-      Host: de8-ru.node.aleque-cdn.net
+      Host: de9-ru.node.aleque-cdn.net
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  servername: de8-ru.node.aleque-cdn.net
-- name: WS-04-vless-1166ms-95.129.236.176
+  servername: de9-ru.node.aleque-cdn.net
+- name: WS-02-vless-976ms-178.236.254.19
   type: vless
-  server: 95.129.236.176
+  server: 178.236.254.198
   port: 443
   tls: true
   skip-cert-verify: true
@@ -61,31 +27,31 @@ proxies:
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /session-ws
+    path: /entry/aleque/nl4
     headers:
-      Host: cdn.playremote.stream
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/131.0.0.0 Safari/537.36
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: cdn.playremote.stream
-- name: WS-05-vless-1176ms-82.148.239.211
-  type: vless
-  server: 82.148.239.211
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /entry/aleque/de10
-    headers:
-      Host: de10-ru.node.aleque-cdn.net
+      Host: nl4-ru.node.aleque-cdn.net
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  servername: de10-ru.node.aleque-cdn.net
-- name: WS-06-vless-1260ms-fr-free.fastes
+  servername: nl4-ru.node.aleque-cdn.net
+- name: WS-03-vless-1037ms-194.147.173.11
+  type: vless
+  server: 194.147.173.117
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  servername: uk1.connectsuite.org
+- name: WS-04-vless-1122ms-fr-free.fastes
   type: vless
   server: fr-free.fastestrelay.com
   port: 443
@@ -102,3 +68,90 @@ proxies:
         like Gecko) Chrome/131.0.0.0 Safari/537.36
   uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
   servername: fr-free.fastestrelay.com
+- name: WS-05-vless-1162ms-82.148.239.211
+  type: vless
+  server: 82.148.239.211
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /entry/aleque/de10
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  servername: de10-ru.node.aleque-cdn.net
+- name: WS-06-vless-1235ms-cdn.playremote
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.playremote.stream
+- name: XH-07-vless-2313ms-178.250.187.12
+  type: vless
+  server: 178.250.187.122
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /DE-frank
+    host: velaroorts.ir
+    mode: stream-one
+  uuid: 9d8bab78-bd7d-44e9-a5c4-75a71a6d5826
+  servername: velaroorts.ir
+- name: XH-08-vless-2613ms-94.241.172.107
+  type: vless
+  server: 94.241.172.107
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: xhttp
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  xhttp-opts:
+    path: /assets/nl02/
+    host: 94.241.172.107
+    mode: packet-up
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  servername: 94.241.172.107
+- name: WS-09-vless-3463ms-198.35.47.129
+  type: vless
+  server: 198.35.47.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /warp
+    headers:
+      Host: us.koude.win
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/131.0.0.0 Safari/537.36
+  uuid: f65b5a08-089d-4b82-b8c1-bb7e613d13ee
+  servername: us.koude.win
